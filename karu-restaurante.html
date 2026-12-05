@@ -32,9 +32,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:wght@400..800&amp;display=swap">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261125">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261205">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/js/main.js?v=20261125" defer></script>
+  <script src="assets/js/main.js?v=20261205" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -104,7 +104,7 @@
       <p class="lead">Karu Restaurante ordena tu día a día: mesas, comandas, delivery y factura electrónica, todo conectado y fácil de usar para mozos, cocina y caja.</p>
       <div class="page-hero__actions">
         <a class="btn btn--chipa btn--lg" href="https://wa.me/595984935082?text=%C2%A1Hola%21%20Quisiera%20pedir%20una%20demo%20gratis%20de%20Karu%20Restaurante." target="_blank" rel="noopener">Pedí una demo gratis <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        <a class="btn btn--outline-light btn--lg" href="#funcionalidades">Ver funcionalidades</a>
+        <a class="btn btn--outline-light btn--lg" href="#demo">Mirá cómo funciona</a>
       </div>
       <ul class="hero__trust hero__trust--light">
         <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> Comandas al instante</li>
@@ -154,6 +154,34 @@
       <li class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> Delivery</li>
     </ul>
   </div>
+</section>
+
+<!-- [EJEMPLO] La animación usa datos de ejemplo: mesas, platos, montos, RUC, timbrado y CDC son ficticios. -->
+<section class="section section--ink" id="demo" aria-labelledby="t-demo">
+  <div class="container">
+    <div class="section-head section-head--center" data-reveal>
+      <p class="eyebrow eyebrow--light">Miralo funcionando</p>
+      <h2 id="t-demo">Del pedido a la factura, en dos minutos</h2>
+      <p>Seguí una mesa de punta a punta: el mozo comanda, la cocina avisa cuando está listo y la caja cobra. Activá la voz, o elegí “Tocá vos” y hacelo con tus propias manos.</p>
+      <p class="shot-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Datos de ejemplo: las mesas, los platos y los montos son ficticios.</p>
+    </div>
+    <div class="demo" data-reveal>
+      <iframe class="demo__frame" id="demo-karu" src="demos/karu-restaurante.html?embed" title="Animación interactiva: así funciona Karu Restaurante" loading="lazy" allow="fullscreen"></iframe>
+    </div>
+    <p class="demo__more"><a class="link-arrow" href="demos/karu-restaurante.html">Verla en pantalla completa <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></p>
+  </div>
+  <script>
+    /* La animación avisa su alto con postMessage; acá se lo aplicamos al recuadro para que no tenga barra de desplazamiento. */
+    (function () {
+      var marco = document.getElementById('demo-karu');
+      window.addEventListener('message', function (e) {
+        if (e.source !== marco.contentWindow || !e.data || typeof e.data.karuDemoAlto !== 'number') return;
+        marco.style.aspectRatio = 'auto';
+        marco.style.minHeight = '0';
+        marco.style.height = e.data.karuDemoAlto + 'px';
+      });
+    })();
+  </script>
 </section>
 
 <section class="section" id="funcionalidades" aria-labelledby="t-func">

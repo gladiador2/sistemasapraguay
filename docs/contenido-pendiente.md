@@ -82,6 +82,7 @@ Esta lista dice qué es inventado y dónde está.
 - [ ] Funciona en tablets y celulares.
 - [ ] Demo gratis con la carta del cliente y capacitación en una tarde.
 - [ ] Los platos de la maqueta son decorativos: sopa paraguaya, bife koygua, mbeju y jugo de mburucuyá.
+- [ ] Animación “Miralo funcionando” (`demos/karu-restaurante.html`, incrustada en la sección `#demo`): muestra el flujo real del sistema con datos de ejemplo. Las mesas, los platos, los montos, los empleados (Ana, Luis, Rosa, Marta), el RUC 80000000-0, el timbrado 12345678 y el CDC de la factura son ficticios. Es un archivo independiente con los colores y tipografías de la app Karu (Outfit, Inter y JetBrains Mono), no los del sitio. Si el sistema cambia, actualizala.
 
 **Japuka Dental** (`japuka-dental.html`)
 

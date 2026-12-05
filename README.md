@@ -25,6 +25,8 @@ Es HTML, CSS y JavaScript puros: sin frameworks, sin paso de compilación y sin 
 ├── contacto.html              Canales y formulario
 ├── privacidad.html            Política de privacidad
 ├── 404.html                   Página de error (usa rutas que empiezan con "/")
+├── demos/
+│   └── karu-restaurante.html  Animación interactiva de Karu, incrustada en su página (con ?embed)
 ├── assets/
 │   ├── css/styles.css         Todos los estilos; los colores y tamaños están al principio
 │   ├── js/main.js             Menú móvil, animaciones, contadores y formulario

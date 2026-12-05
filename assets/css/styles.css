@@ -1009,6 +1009,13 @@ body.menu-open { overflow: hidden; }
 .shot-link { display: block; border-radius: var(--radius); }
 .section-head .shot-note { margin-top: 18px; font-size: var(--fs-sm); font-weight: 600; color: var(--text-soft); }
 .shot-note .icon { display: inline-block; width: 18px; height: 18px; margin-right: 6px; vertical-align: -4px; color: var(--terere-700); }
+.section--ink .section-head .shot-note { color: var(--text-on-dark); }
+.section--ink .shot-note .icon { color: var(--chipa); }
+
+/* Animación incrustada (carpeta demos/): la animación avisa su alto y un script de la página lo aplica */
+.demo { max-width: 960px; margin-inline: auto; }
+.demo__frame { display: block; width: 100%; aspect-ratio: 5 / 4; min-height: 420px; border: 0; background: transparent; }
+.demo__more { margin-top: 24px; text-align: center; }
 
 /* Lema de cada sistema con el hilo tricolor debajo */
 .tagline { margin-top: 14px; font-weight: 700; letter-spacing: .01em; }
