@@ -1126,55 +1126,18 @@ body.menu-open { overflow: hidden; }
   .mock-pos__items { border-right: 0; border-bottom: 1px solid var(--line); }
 }
 
-/* Salón y comanda de Karu Restaurante */
-.mock-resto { position: relative; width: min(100%, 540px); padding-bottom: 185px; }
-.mock-resto__screen {
-  width: 88%;
-  overflow: hidden;
-  border: 8px solid #0E1528;
-  border-radius: 28px;
-  background: #fff;
-  color: var(--text);
-  font-size: var(--fs-sm);
-  box-shadow: var(--shadow-lg);
-}
-.mock-resto__bar { display: flex; align-items: center; justify-content: space-between; gap: 12px; padding: 14px 18px; border-bottom: 1px solid var(--line); background: #FDFAF5; }
-.mock-resto__bar b { font-family: var(--font-display); color: var(--tinta); }
-.mock-resto__bar small { color: var(--text-soft); font-weight: 600; }
-.mock-tables { display: grid; grid-template-columns: repeat(3, 1fr); gap: 10px; padding: 16px; list-style: none; }
-.mock-tables li { padding: 14px 8px; border-radius: 14px; text-align: center; line-height: 1.3; }
-.mock-tables b { display: block; color: var(--tinta); }
-.mock-tables small { display: block; font-size: .75rem; font-weight: 700; }
-.mock-tables .is-free { background: var(--terere-50); }
-.mock-tables .is-free small { color: var(--terere-700); }
-.mock-tables .is-busy { background: var(--pitanga-50); }
-.mock-tables .is-busy small { color: var(--pitanga-700); }
-.mock-tables .is-pay { background: var(--chipa-100); }
-.mock-tables .is-pay small { color: var(--chipa-800); }
-.mock-tables .is-booked { background: var(--ypacarai-50); }
-.mock-tables .is-booked small { color: var(--ypacarai-700); }
-.mock-resto__legend { display: flex; flex-wrap: wrap; gap: 6px 14px; padding: 0 16px 16px; color: var(--text-soft); font-size: .75rem; font-weight: 600; }
-.mock-resto__legend span::before { content: ""; display: inline-block; width: 8px; height: 8px; margin-right: 6px; border-radius: 50%; background: var(--terere); }
-.mock-resto__legend .is-busy::before { background: var(--pitanga); }
-.mock-resto__legend .is-pay::before { background: var(--chipa); }
-.mock-ticket {
-  position: absolute;
-  right: -8px;
-  bottom: 0;
-  width: min(56%, 270px);
-  padding: 16px 18px;
-  border-radius: 18px;
-  background: #FFFDF8;
-  color: var(--text);
-  font-size: var(--fs-sm);
-  box-shadow: var(--shadow-lg);
-  transform: rotate(3deg);
-}
-.mock-ticket__head { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: 8px; }
-.mock-ticket__head b { font-family: var(--font-display); color: var(--tinta); }
-.mock-ticket__items { display: grid; gap: 6px; margin: 12px 0; padding: 12px 0; list-style: none; border-block: 1px dashed var(--line-strong); color: var(--tinta); font-weight: 600; }
-.mock-ticket__foot { display: flex; align-items: center; gap: 6px; color: var(--text-soft); font-size: .8125rem; font-weight: 600; }
-.mock-ticket__foot .icon { width: 16px; height: 16px; }
+/* Karu Restaurante: carta con fotos y captura de celular */
+.platos { display: grid; gap: 16px; grid-template-columns: repeat(2, minmax(0, 1fr)); list-style: none; }
+@media (min-width: 900px) { .platos { gap: 20px; grid-template-columns: repeat(4, minmax(0, 1fr)); } }
+.plato { margin: 0; overflow: hidden; border: 1px solid var(--line); border-radius: var(--radius); background: var(--blanco); box-shadow: var(--shadow-sm); }
+.plato img { display: block; width: 100%; height: auto; aspect-ratio: 4 / 3; object-fit: cover; }
+.plato figcaption { display: flex; flex-wrap: wrap; align-items: baseline; justify-content: space-between; gap: 4px 12px; padding: 14px 16px; }
+.plato b { font-family: var(--font-display); color: var(--tinta); }
+.plato span { color: var(--text-soft); font-size: var(--fs-sm); font-weight: 700; white-space: nowrap; font-variant-numeric: tabular-nums; }
+.creditos { margin-top: 28px; color: var(--text-soft); font-size: var(--fs-xs); text-align: center; }
+.creditos a { color: inherit; }
+.shot--phone { justify-self: center; width: min(100%, 340px); }
+.shot--phone img { border: 8px solid var(--tinta); border-radius: 36px; }
 
 /* 10. Proceso, números, testimonios y FAQ --------------------------------- */
 .steps {

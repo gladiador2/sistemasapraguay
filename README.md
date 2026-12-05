@@ -33,6 +33,8 @@ Es HTML, CSS y JavaScript puros: sin frameworks, sin paso de compilación y sin 
 │   └── img/
 │       ├── marca/             Logos, isotipos y encaje de ñandutí (SVG y PNG)
 │       ├── productos/         Íconos de Factura Pya'e, Ñañemu POS y Karu Restaurante
+│       ├── japuka-dental/     Capturas de Japuka Dental (WebP de 1440 y 800 px)
+│       ├── karu-restaurante/  Capturas de Karu y fotos de platos (platos/, de Wikimedia Commons)
 │       ├── og-image.png       Imagen al compartir en redes y WhatsApp
 │       └── icon-*.png         Íconos de la app
 ├── favicon.svg · favicon.ico · apple-touch-icon.png · site.webmanifest

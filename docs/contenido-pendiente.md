@@ -33,7 +33,7 @@ Esta lista dice qué es inventado y dónde está.
 | Equipo | `nosotros.html` | Las seis personas son inventadas. Reemplazá nombres, cargos y descripciones, y si querés, poné fotos en lugar de las iniciales. |
 | Historia y línea de tiempo | `nosotros.html` | Los años 2019, 2020, 2022, 2024 y 2026, y el relato de cómo nació la empresa. Ahora dice que nació en San Juan Nepomuceno, para coincidir con la ubicación real, pero el relato sigue siendo inventado. |
 | Instalador de Ñañemu POS | `nanemu-pos.html` | El botón apunta a `descargas/nanemu-pos-setup.exe`, que no existe. El instalador anterior tampoco estaba en el repositorio. GitHub no acepta archivos de más de 100 MB en el repositorio, así que conviene subirlo a **GitHub Releases** y cambiar el enlace. |
-| Karu Restaurante | `karu-restaurante.html` | Es un sistema nuevo y toda su página es de ejemplo: funciones, pasos, preguntas frecuentes y maqueta. Si todavía no existe, quitalo del menú, del pie y del inicio, o presentalo como “próximamente”. |
+| Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar, las preguntas frecuentes y la integración con Factura Pya'e (ver la sección de Karu más abajo). |
 | Política de privacidad | `privacidad.html` | Es un texto modelo. Pedí que la revise un profesional. |
 
 ---
@@ -78,10 +78,11 @@ Esta lista dice qué es inventado y dónde está.
 
 **Karu Restaurante** (`karu-restaurante.html`)
 
-- [ ] Funciones: mesas y salón, comandas a cocina, carta con QR, delivery, cuentas divididas, insumos y recetas, reportes y factura electrónica con Factura Pya'e.
-- [ ] Funciona en tablets y celulares.
+- [ ] Funciones (salen del sistema real): plano del salón en vivo, unir y separar mesas, comandas a la pantalla de cocina con cronómetro, platos agotados, dividir la cuenta, pre-cuenta en impresora de 80 mm, caja con vuelto, tarjeta y transferencia, factura electrónica, reservas, reportes con IVA y CSV, editor del plano, 4 temas y entrada por PIN. Ya no se prometen carta con QR, delivery ni insumos y recetas, porque el sistema no los tiene.
+- [ ] Capturas (`assets/img/karu-restaurante/`): se sacaron del sistema real con una base de demostración aparte. Las mesas, los pedidos, los mozos (Ana Rojas, Luis Gómez), la cajera (Rosa Vera), la administradora (Marta Sosa), los clientes, las reservas (sin teléfonos) y la semana de ventas de los reportes son ficticios. Para regenerarlas, sacalas en 1440 × 900 (el celular en 390 × 844 con el tema Paraguay) y convertílas a WebP de 1440 y 800 px de ancho.
+- [ ] Fotos de los platos (`assets/img/karu-restaurante/platos/` y las que aparecen en las capturas): son de Wikimedia Commons, con licencias libres (CC BY, CC BY-SA y CC0). Los créditos están en la página, debajo de “La carta, con fotos”. Las licencias CC BY-SA piden citar al autor y la licencia: si cambiás una foto, actualizá su crédito. Los precios son de ejemplo.
 - [ ] Demo gratis con la carta del cliente y capacitación en una tarde.
-- [ ] Los platos de la maqueta son decorativos: sopa paraguaya, bife koygua, mbeju y jugo de mburucuyá.
+- [ ] Preguntas frecuentes: “funciona igual en un café de cuatro mesas que en un restaurante con varias sucursales” y la factura con Factura Pya'e. Confirmalo antes de prometerlo.
 - [ ] Animación “Miralo funcionando” (`demos/karu-restaurante.html`, incrustada en la sección `#demo`): muestra el flujo real del sistema con datos de ejemplo. Las mesas, los platos, los montos, los empleados (Ana, Luis, Rosa, Marta), el RUC 80000000-0, el timbrado 12345678 y el CDC de la factura son ficticios. Es un archivo independiente con los colores y tipografías de la app Karu (Outfit, Inter y JetBrains Mono), no los del sitio. Si el sistema cambia, actualizala.
 
 **Japuka Dental** (`japuka-dental.html`)
@@ -105,7 +106,7 @@ Despensa Ña Rosa, la factura 001-001-0001284 y los montos en guaraníes son dec
 
 - **Redes sociales:** hay un bloque comentado en el pie de cada página, listo para completar.
 - **Fotos reales** del equipo, la oficina y clientes.
-- **Capturas reales** de Factura Pya'e, Ñañemu POS y Karu Restaurante, en lugar de las maquetas.
+- **Capturas reales** de Factura Pya'e y Ñañemu POS, en lugar de las maquetas.
 - **Logos de clientes**, con su permiso.
 - **Calle y número** de la oficina en `contacto.html` y en los datos estructurados de `index.html`. El enlace al mapa ya está.
 - **Formulario con envío directo**, por ejemplo con Formspree, si querés recibir mensajes sin que se abra WhatsApp o el correo.

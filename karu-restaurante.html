@@ -4,7 +4,7 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Karu Restaurante · Sistema para restaurantes | Sistemas Paraguay</title>
-  <meta name="description" content="Karu Restaurante ordena tu salón, tu cocina y tu caja: mesas, comandas, carta con QR, delivery y factura electrónica en un solo sistema.">
+  <meta name="description" content="Karu Restaurante ordena tu salón, tu cocina y tu caja: mesas, comandas a cocina, cuentas divididas, reservas y factura electrónica en un solo sistema.">
   <link rel="canonical" href="https://sistemasparaguay.com.py/karu-restaurante.html">
   <meta name="theme-color" content="#FBF7F0">
 
@@ -13,7 +13,7 @@
   <meta property="og:locale" content="es_PY">
   <meta property="og:site_name" content="Sistemas Paraguay">
   <meta property="og:title" content="Karu Restaurante · Sistema para restaurantes | Sistemas Paraguay">
-  <meta property="og:description" content="Karu Restaurante ordena tu salón, tu cocina y tu caja: mesas, comandas, carta con QR, delivery y factura electrónica en un solo sistema.">
+  <meta property="og:description" content="Karu Restaurante ordena tu salón, tu cocina y tu caja: mesas, comandas a cocina, cuentas divididas, reservas y factura electrónica en un solo sistema.">
   <meta property="og:url" content="https://sistemasparaguay.com.py/karu-restaurante.html">
   <meta property="og:image" content="https://sistemasparaguay.com.py/assets/img/og-image.png">
   <meta property="og:image:width" content="1200">
@@ -32,7 +32,7 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:wght@400..800&amp;display=swap">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261205">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261205b">
   <script>document.documentElement.classList.add('js');</script>
   <script src="assets/js/main.js?v=20261205" defer></script>
   <script type="application/ld+json">
@@ -87,7 +87,9 @@
 </div>
 
 <main id="contenido">
-<!-- [EJEMPLO] Karu Restaurante es un sistema nuevo: todas sus funciones, plazos y datos de esta página son de ejemplo. -->
+<!-- Las capturas son del sistema real con una base de demostración: mesas, pedidos, mozos, clientes, reservas y montos son ficticios.
+     Las fotos de los platos son de Wikimedia Commons, con licencias libres (créditos al pie de "La carta, con fotos").
+     Detalle en docs/contenido-pendiente.md, sección "Karu Restaurante". -->
 <section class="page-hero page-hero--product page-hero--karu" aria-labelledby="titulo">
   <svg class="nanduti nanduti--chipa-light nanduti--spin" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><use href="#nanduti"></use></svg>
   <div class="container page-hero__grid">
@@ -99,44 +101,25 @@
           <p class="product-id__meaning"><span lang="gn">Karu</span> significa “comer” en guaraní</p>
         </div>
       </div>
+      <p class="eyebrow eyebrow--light mt-24">Sistema para restaurantes</p>
       <h1 id="titulo">Tu restaurante, en buenas manos</h1>
       <p class="tagline">Salón, cocina y caja en un solo lugar.</p>
-      <p class="lead">Karu Restaurante ordena tu día a día: mesas, comandas, delivery y factura electrónica, todo conectado y fácil de usar para mozos, cocina y caja.</p>
+      <p class="lead">El mozo comanda desde el celular, la cocina ve cada pedido con su cronómetro y la caja cobra con factura electrónica. Todo conectado en tiempo real, con montos en guaraníes.</p>
       <div class="page-hero__actions">
         <a class="btn btn--chipa btn--lg" href="https://wa.me/595984935082?text=%C2%A1Hola%21%20Quisiera%20pedir%20una%20demo%20gratis%20de%20Karu%20Restaurante." target="_blank" rel="noopener">Pedí una demo gratis <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
-        <a class="btn btn--outline-light btn--lg" href="#demo">Mirá cómo funciona</a>
+        <a class="btn btn--outline-light btn--lg" href="#pantallas">Ver las pantallas</a>
       </div>
       <ul class="hero__trust hero__trust--light">
         <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> Comandas al instante</li>
-        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> Factura electrónica incluida</li>
-        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> En tablet o celular</li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> Factura electrónica</li>
+        <li><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="m16 9-5.5 5.5L8 12"/></svg> Celular, tablet o PC</li>
       </ul>
     </div>
     <div class="page-hero__visual">
-      <div class="mock-resto" role="img" aria-label="Ejemplo de la pantalla de salón de Karu Restaurante, con mesas y una comanda enviada a cocina">
-        <div class="mock-resto__screen">
-          <div class="mock-resto__bar"><b>Salón principal</b><small>Hoy · 21:15</small></div>
-          <ul class="mock-tables">
-            <li class="is-free"><b>Mesa 1</b><small>Libre</small></li>
-            <li class="is-busy"><b>Mesa 2</b><small>₲ 245.000</small></li>
-            <li class="is-busy"><b>Mesa 3</b><small>₲ 120.000</small></li>
-            <li class="is-pay"><b>Mesa 4</b><small>Por cobrar</small></li>
-            <li class="is-free"><b>Mesa 5</b><small>Libre</small></li>
-            <li class="is-booked"><b>Mesa 6</b><small>Reserva 21:30</small></li>
-          </ul>
-          <div class="mock-resto__legend"><span class="is-free">Libre</span><span class="is-busy">Ocupada</span><span class="is-pay">Por cobrar</span></div>
-        </div>
-        <div class="mock-ticket">
-          <div class="mock-ticket__head"><b>Mesa 4 · Comanda 57</b><span class="badge badge--chipa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 11v5"/><path d="M14 11v5"/><path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z"/><path d="M6 16h12"/></svg> En cocina</span></div>
-          <ul class="mock-ticket__items">
-            <li><span>2 × Sopa paraguaya</span></li>
-            <li><span>1 × Bife koygua</span></li>
-            <li><span>2 × Mbeju</span></li>
-            <li><span>1 × Jugo de mburucuyá</span></li>
-          </ul>
-          <p class="mock-ticket__foot"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg> Hace 8 minutos</p>
-        </div>
-      </div>
+      <figure class="shot">
+        <img src="assets/img/karu-restaurante/pedido-800.webp" srcset="assets/img/karu-restaurante/pedido-800.webp 800w, assets/img/karu-restaurante/pedido.webp 1440w" sizes="(min-width: 1200px) 520px, (min-width: 1024px) 42vw, 100vw" width="1440" height="900" fetchpriority="high" alt="Pedido de la mesa 4 y 5 en Karu Restaurante: a la izquierda el ticket con lo enviado a cocina y lo que falta enviar, a la derecha la carta con fotos de los platos y sus precios">
+        <figcaption>Datos de ejemplo</figcaption>
+      </figure>
     </div>
   </div>
 </section>
@@ -153,6 +136,75 @@
       <li class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M2 12h20"/><path d="M20 12v8a2 2 0 0 1-2 2H6a2 2 0 0 1-2-2v-8"/><path d="m4 8 16-4"/><path d="m8.86 6.78-.45-1.81a2 2 0 0 1 1.45-2.43l1.94-.48a2 2 0 0 1 2.43 1.46l.45 1.8"/></svg> Rotiserías</li>
       <li class="chip"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg> Delivery</li>
     </ul>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-resuelve">
+  <div class="container">
+    <div class="section-head section-head--center" data-reveal>
+      <p class="eyebrow">Qué resuelve</p>
+      <h2 id="t-resuelve">Sin papelitos ni corridas</h2>
+    </div>
+    <div class="grid grid--3">
+      <article class="card" data-reveal>
+        <span class="tile tile--chipa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
+        <h3>El salón, en vivo</h3>
+        <p>Cada mesa muestra si está libre, ocupada, esperando platos o con la cuenta pedida. Uní mesas para un grupo grande y separalas después.</p>
+      </article>
+      <article class="card" data-reveal style="--delay:.08s">
+        <span class="tile tile--red"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><line x1="10" x2="14" y1="2" y2="2"/><line x1="12" x2="15" y1="14" y2="11"/><circle cx="12" cy="14" r="8"/></svg></span>
+        <h3>La cocina, ordenada</h3>
+        <p>Las comandas llegan a la pantalla de cocina con un cronómetro que se pone en rojo a los 10 minutos. Al marcar Listo, el mozo recibe el aviso.</p>
+      </article>
+      <article class="card" data-reveal style="--delay:.16s">
+        <span class="tile tile--green"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="20" height="12" x="2" y="6" rx="2"/><circle cx="12" cy="12" r="2"/><path d="M6 12h.01M18 12h.01"/></svg></span>
+        <h3>La caja, sin errores</h3>
+        <p>Efectivo con el vuelto calculado, tarjeta o transferencia. Cuentas divididas, factura electrónica y arqueo al cerrar el turno.</p>
+      </article>
+    </div>
+  </div>
+</section>
+
+<section class="section section--white" id="pantallas" aria-labelledby="t-pantallas">
+  <div class="container">
+    <div class="section-head section-head--center" data-reveal>
+      <p class="eyebrow">Pantallas</p>
+      <h2 id="t-pantallas">Así se ve Karu Restaurante</h2>
+      <p>Estas son las pantallas principales. Tocá una imagen para verla en grande.</p>
+      <p class="shot-note"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></svg> Datos de ejemplo: las mesas, los pedidos, los mozos y los montos son ficticios.</p>
+    </div>
+    <div class="grid grid--2">
+      <article class="card shot-card" data-reveal>
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/plano.webp"><img src="assets/img/karu-restaurante/plano-800.webp" srcset="assets/img/karu-restaurante/plano-800.webp 800w, assets/img/karu-restaurante/plano.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Plano del salón principal con mesas libres, ocupadas, esperando platos y con la cuenta pedida, la cocina, la barra y la entrada"></a></figure>
+        <h3>Plano del salón</h3>
+        <p>Las mesas en su lugar, con su estado, el mozo y los minutos que llevan. El número rojo avisa los platos que ya están listos.</p>
+      </article>
+      <article class="card shot-card" data-reveal style="--delay:.08s">
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/dividir.webp"><img src="assets/img/karu-restaurante/dividir-800.webp" srcset="assets/img/karu-restaurante/dividir-800.webp 800w, assets/img/karu-restaurante/dividir.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Pantalla para dividir la cuenta de las mesas 4 y 5, con la cuenta actual a la izquierda y la sub-cuenta a la derecha"></a></figure>
+        <h3>Dividir la cuenta</h3>
+        <p>Tocá un plato y pasa a la otra cuenta, de a una unidad. Los totales se recalculan solos y cada parte llega a la caja por separado.</p>
+      </article>
+      <article class="card shot-card" data-reveal>
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/cocina.webp"><img src="assets/img/karu-restaurante/cocina-800.webp" srcset="assets/img/karu-restaurante/cocina-800.webp 800w, assets/img/karu-restaurante/cocina.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Pantalla de cocina en modo oscuro con comandas por cocinar y listas, cada una con su cronómetro"></a></figure>
+        <h3>Pantalla de cocina</h3>
+        <p>Cada comanda es una tarjeta con su mesa, el mozo y el cronómetro. El cocinero tacha lo que termina y marca Listo.</p>
+      </article>
+      <article class="card shot-card" data-reveal style="--delay:.08s">
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/caja.webp"><img src="assets/img/karu-restaurante/caja-800.webp" srcset="assets/img/karu-restaurante/caja-800.webp 800w, assets/img/karu-restaurante/caja.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Pantalla de caja cobrando la mesa 3 en efectivo, con el monto entregado y el vuelto calculado"></a></figure>
+        <h3>Caja y cobros</h3>
+        <p>La cola de cobro con las cuentas pedidas primero. En efectivo, Karu calcula el vuelto; también tarjeta y transferencia o QR.</p>
+      </article>
+      <article class="card shot-card" data-reveal>
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/reservas.webp"><img src="assets/img/karu-restaurante/reservas-800.webp" srcset="assets/img/karu-restaurante/reservas-800.webp 800w, assets/img/karu-restaurante/reservas.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Lista de reservas del día con la hora, el nombre, la cantidad de personas y la mesa asignada"></a></figure>
+        <h3>Reservas</h3>
+        <p>Las reservas del día con la hora, las personas y la mesa. Al abrir la mesa, la reserva queda sentada.</p>
+      </article>
+      <article class="card shot-card" data-reveal style="--delay:.08s">
+        <figure class="shot"><a class="shot-link" href="assets/img/karu-restaurante/reportes.webp"><img src="assets/img/karu-restaurante/reportes-800.webp" srcset="assets/img/karu-restaurante/reportes-800.webp 800w, assets/img/karu-restaurante/reportes.webp 1440w" sizes="(min-width: 1200px) 540px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Reporte de ventas de los últimos 7 días con el total vendido, el ticket promedio, los medios de pago y el IVA del período"></a></figure>
+        <h3>Reportes de ventas</h3>
+        <p>Ventas del día, de la semana o del mes, por medio de pago, con el IVA liquidado y el CSV listo para tu contador.</p>
+      </article>
+    </div>
   </div>
 </section>
 
@@ -184,55 +236,88 @@
   </script>
 </section>
 
-<section class="section" id="funcionalidades" aria-labelledby="t-func">
+<section class="section" aria-labelledby="t-carta">
   <div class="container">
     <div class="section-head section-head--center" data-reveal>
-      <p class="eyebrow">Funcionalidades</p>
-      <h2 id="t-func">Todo tu local, conectado</h2>
-      <p>Del pedido en la mesa a la factura electrónica, sin papelitos ni corridas.</p>
+      <p class="eyebrow">La carta, con fotos</p>
+      <h2 id="t-carta">Cada plato, con su foto y su precio</h2>
+      <p>Subí la foto de cada plato desde el sistema: el mozo la ve en la carta y encuentra lo que pide la mesa de un vistazo. Si un plato se termina, la cocina lo marca como agotado y nadie lo puede pedir.</p>
     </div>
-    <div class="grid grid--4 grid--4-fixed">
-      <article class="card" data-reveal>
-        <span class="tile tile--chipa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="7" height="7" x="3" y="3" rx="1"/><rect width="7" height="7" x="14" y="3" rx="1"/><rect width="7" height="7" x="14" y="14" rx="1"/><rect width="7" height="7" x="3" y="14" rx="1"/></svg></span>
-        <h3>Mesas y salón</h3>
-        <p>Mirá en tiempo real qué mesas están libres, ocupadas o por cobrar.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.06s">
-        <span class="tile tile--red"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M10 11v5"/><path d="M14 11v5"/><path d="M6 12.65c0-.457-.316-.844-.727-1.041A4 4 0 017.52 4.034a1.53 1.53 0 001.367-.547 4 4 0 016.225 0 1.53 1.53 0 001.367.547 4 4 0 012.248 7.575c-.411.197-.727.584-.727 1.04V19a2 2 0 01-2 2H8a2 2 0 01-2-2z"/><path d="M6 16h12"/></svg></span>
-        <h3>Comandas a cocina</h3>
-        <p>Los pedidos llegan a la cocina al instante, en pantalla o impresos.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.12s">
-        <span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><rect width="5" height="5" x="3" y="3" rx="1"/><rect width="5" height="5" x="16" y="3" rx="1"/><rect width="5" height="5" x="3" y="16" rx="1"/><path d="M21 16h-3a2 2 0 0 0-2 2v3"/><path d="M21 21v.01"/><path d="M12 7v3a2 2 0 0 1-2 2H7"/><path d="M3 12h.01"/><path d="M12 3h.01"/><path d="M12 16v.01"/><path d="M16 12h1"/><path d="M21 12v.01"/><path d="M12 21v-1"/></svg></span>
-        <h3>Carta digital con QR</h3>
-        <p>Tus clientes ven la carta desde el celular, con fotos y precios al día.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.18s">
-        <span class="tile tile--green"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="18.5" cy="17.5" r="3.5"/><circle cx="5.5" cy="17.5" r="3.5"/><circle cx="15" cy="5" r="1"/><path d="M12 17.5V14l-3-3 4-3 2 3h2"/></svg></span>
-        <h3>Delivery y para llevar</h3>
-        <p>Pedidos por teléfono, WhatsApp o mostrador, todos en un solo lugar.</p>
-      </article>
-      <article class="card" data-reveal>
-        <span class="tile tile--pink"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 3h5v5"/><path d="M8 3H3v5"/><path d="M12 22v-8.3a4 4 0 0 0-1.172-2.872L3 3"/><path d="m15 9 6-6"/></svg></span>
-        <h3>Cuentas divididas</h3>
-        <p>Dividí la cuenta por persona o por plato, y sumá la propina.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.06s">
-        <span class="tile tile--pyae"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M6 22a2 2 0 0 1-2-2V4a2 2 0 0 1 2-2h8a2.4 2.4 0 0 1 1.704.706l3.588 3.588A2.4 2.4 0 0 1 20 8v12a2 2 0 0 1-2 2z"/><path d="M14 2v5a1 1 0 0 0 1 1h5"/><path d="m9 15 2 2 4-4"/></svg></span>
-        <h3>Factura electrónica</h3>
-        <p>Facturá con la SIFEN desde la caja, gracias a Factura Pya'e.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.12s">
-        <span class="tile tile--chipa"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11 21.73a2 2 0 0 0 2 0l7-4A2 2 0 0 0 21 16V8a2 2 0 0 0-1-1.73l-7-4a2 2 0 0 0-2 0l-7 4A2 2 0 0 0 3 8v8a2 2 0 0 0 1 1.73z"/><path d="M12 22V12"/><polyline points="3.29 7 12 12 20.71 7"/><path d="m7.5 4.27 9 5.15"/></svg></span>
-        <h3>Insumos y recetas</h3>
-        <p>Descontá los ingredientes de cada plato y evitá quedarte sin nada.</p>
-      </article>
-      <article class="card" data-reveal style="--delay:.18s">
-        <span class="tile tile--ink"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 3v16a2 2 0 0 0 2 2h16"/><path d="M18 17V9"/><path d="M13 17V5"/><path d="M8 17v-3"/></svg></span>
-        <h3>Reportes claros</h3>
-        <p>Ventas por plato, por mozo y por turno, para decidir mejor.</p>
-      </article>
+    <ul class="platos" data-reveal>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/empanadas-de-carne-3.webp" width="600" height="450" loading="lazy" decoding="async" alt="Empanadas de carne"><figcaption><b>Empanadas de carne</b> <span>Gs. 18.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/chipa-guasu.webp" width="600" height="450" loading="lazy" decoding="async" alt="Chipa guasu"><figcaption><b>Chipa guasu</b> <span>Gs. 22.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/sopa-paraguaya.webp" width="600" height="450" loading="lazy" decoding="async" alt="Sopa paraguaya"><figcaption><b>Sopa paraguaya</b> <span>Gs. 15.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/vori-vori.webp" width="600" height="450" loading="lazy" decoding="async" alt="Vori vori"><figcaption><b>Vori vori</b> <span>Gs. 35.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/bife-de-chorizo.webp" width="600" height="450" loading="lazy" decoding="async" alt="Bife de chorizo"><figcaption><b>Bife de chorizo</b> <span>Gs. 85.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/milanesa-napolitana.webp" width="600" height="450" loading="lazy" decoding="async" alt="Milanesa napolitana"><figcaption><b>Milanesa napolitana</b> <span>Gs. 55.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/combo-terere-y-chipa.webp" width="600" height="450" loading="lazy" decoding="async" alt="Tereré y chipa"><figcaption><b>Tereré y chipa</b> <span>Gs. 25.000</span></figcaption></figure></li>
+      <li><figure class="plato"><img src="assets/img/karu-restaurante/platos/flan-casero.webp" width="600" height="450" loading="lazy" decoding="async" alt="Flan casero"><figcaption><b>Flan casero</b> <span>Gs. 18.000</span></figcaption></figure></li>
+    </ul>
+    <details class="creditos">
+      <summary>Créditos de las fotos de los platos</summary>
+      <p>Fotos de Wikimedia Commons, con licencias libres. También aparecen en las capturas. <a href="https://commons.wikimedia.org/wiki/File:Empanadas_de_carne_argentina_al_horno.jpg" target="_blank" rel="noopener">Empanadas de carne</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Paraguayan_chipa_guaz%C3%BA.jpg" target="_blank" rel="noopener">Chipa guasu</a>: Amambay T, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Sopa_paraguaya_cortada_en_porciones.jpg" target="_blank" rel="noopener">Sopa paraguaya</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Mandioca_frita_en_restaurante_de_Argentina.jpg" target="_blank" rel="noopener">Mandioca frita</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:La_Vaca_Loca_300_Bife_de_Chorizo_Sirloin_Steak.jpg" target="_blank" rel="noopener">Bife de chorizo</a>: Yotam Nachum, <a href="https://creativecommons.org/publicdomain/zero/1.0/deed.en" target="_blank" rel="noopener">CC0</a> · <a href="https://commons.wikimedia.org/wiki/File:Milanesa_napolitana_argentina.jpg" target="_blank" rel="noopener">Milanesa napolitana</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by/3.0" target="_blank" rel="noopener">CC BY 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Pollo_asado_a_la_parrilla_con_le%C3%B1a.jpg" target="_blank" rel="noopener">Pollo a la parrilla</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Vor%C3%AD_vor%C3%AD_paraguay.jpg" target="_blank" rel="noopener">Vori vori</a>: Overkill53, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Plato_casero_de_%C3%B1oquis_argentinos_con_salsa_y_queso_rallado.jpg" target="_blank" rel="noopener">Pastas caseras</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Vaso_de_cerveza.jpg" target="_blank" rel="noopener">Cerveza Pilsen 1L</a>: Gorivero, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Jugo_de_naranja_2.JPG" target="_blank" rel="noopener">Jugo natural</a>: Saloca, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Flan_casero_(presentaci%C3%B3n).jpg" target="_blank" rel="noopener">Flan casero</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Queso_y_dulce_de_batata,_postre_tradicional_argentino.jpg" target="_blank" rel="noopener">Dulce de leche con queso</a>: Horacio Cambeiro, <a href="https://creativecommons.org/licenses/by-sa/3.0" target="_blank" rel="noopener">CC BY-SA 3.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Ice_cream_with_garnish.jpg" target="_blank" rel="noopener">Helado 2 bochas</a>: Izak.50, <a href="https://creativecommons.org/licenses/by/4.0" target="_blank" rel="noopener">CC BY 4.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Asado_argentino_en_parrilla_a_carb%C3%B3n.jpg" target="_blank" rel="noopener">Combo Asado para 2</a>: felixion, <a href="https://creativecommons.org/licenses/by-sa/2.0" target="_blank" rel="noopener">CC BY-SA 2.0</a> · <a href="https://commons.wikimedia.org/wiki/File:Chipa_paraguaya_reci%C3%A9n_horneada.jpg" target="_blank" rel="noopener">Combo Tereré y Chipa</a>: Camdiaz91, <a href="https://creativecommons.org/licenses/by-sa/4.0" target="_blank" rel="noopener">CC BY-SA 4.0</a>.</p>
+    </details>
+  </div>
+</section>
+
+<section class="section section--white" aria-labelledby="t-celular">
+  <div class="container split">
+    <div data-reveal>
+      <p class="eyebrow">En el celular del mozo</p>
+      <h2 id="t-celular" class="why__title">Funciona en el celular, la tablet y la computadora</h2>
+      <p class="lead mt-24">Se instala como una app y abre a pantalla completa. Cada persona entra con su PIN de cuatro dígitos y ve directamente lo suyo.</p>
+      <ul class="checks mt-24">
+        <li>El mozo abre la mesa, carga los platos con notas para la cocina y comanda sin moverse.</li>
+        <li>Recibe el aviso en el celular cuando la cocina marca un plato como listo.</li>
+        <li>Imprime la pre-cuenta en la impresora térmica de 80 mm.</li>
+        <li>Cuatro temas a elegir: Claro, Oscuro, Odoo y Paraguay.</li>
+      </ul>
     </div>
+    <figure class="shot shot--phone" data-reveal style="--delay:.08s">
+      <a class="shot-link" href="assets/img/karu-restaurante/movil.webp"><img src="assets/img/karu-restaurante/movil-400.webp" srcset="assets/img/karu-restaurante/movil-400.webp 400w, assets/img/karu-restaurante/movil.webp 780w" sizes="340px" width="780" height="1688" loading="lazy" decoding="async" alt="Karu Restaurante en un celular con el tema Paraguay: la carta con fotos de la mesa 2 y el resumen del pedido abajo"></a>
+      <figcaption class="muted">Tema Paraguay en el celular. Datos de ejemplo.</figcaption>
+    </figure>
+  </div>
+</section>
+
+<section class="section section--ink" aria-labelledby="t-roles">
+  <svg class="nanduti nanduti--white nanduti--spin why__deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><use href="#nanduti"></use></svg>
+  <div class="container split">
+    <div data-reveal>
+      <p class="eyebrow eyebrow--light">Roles y permisos</p>
+      <h2 id="t-roles" class="why__title">Cada uno hace lo suyo</h2>
+      <p class="lead why__lead">Mozos, cocina, caja y administración trabajan sobre la misma información, cada uno con lo que necesita. El mozo comanda, pero no cobra: eso queda en la caja.</p>
+    </div>
+    <div data-reveal style="--delay:.08s">
+      <ul class="checks checks--light">
+        <li>Los mozos comandan, dividen la cuenta, unen mesas e imprimen la pre-cuenta.</li>
+        <li>La cocina ve y marca las comandas de su estación, y avisa qué platos se agotaron.</li>
+        <li>La caja cobra, aplica descuentos y propinas, emite la factura y cierra el turno con su arqueo.</li>
+        <li>Administración arma el plano, carga la carta con fotos y revisa los reportes.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section class="section" aria-labelledby="t-medida">
+  <div class="container split">
+    <div data-reveal>
+      <p class="eyebrow">A medida</p>
+      <h2 id="t-medida" class="why__title">Lo adaptamos a tu local</h2>
+      <p class="lead mt-24">Dibujá tu salón arrastrando mesas, paredes y la barra. Cambiá formas, asientos y medidas, y el plano nuevo les llega a los mozos al guardar.</p>
+      <ul class="cluster list-reset mt-24">
+        <li class="chip">Plano del salón</li>
+        <li class="chip">Zonas y terraza</li>
+        <li class="chip">Carta con fotos</li>
+        <li class="chip">Impresoras de cocina y caja</li>
+        <li class="chip">Datos del ticket y logo</li>
+        <li class="chip">Usuarios y PIN</li>
+      </ul>
+    </div>
+    <figure class="shot" data-reveal style="--delay:.08s">
+      <a class="shot-link" href="assets/img/karu-restaurante/editor.webp"><img src="assets/img/karu-restaurante/editor-800.webp" srcset="assets/img/karu-restaurante/editor-800.webp 800w, assets/img/karu-restaurante/editor.webp 1440w" sizes="(min-width: 1200px) 560px, (min-width: 900px) 45vw, 100vw" width="1440" height="900" loading="lazy" decoding="async" alt="Editor del plano del salón con la mesa 3 seleccionada y su panel de propiedades: nombre, forma, asientos, medidas y rotación"></a>
+      <figcaption class="muted">Modo Edición del plano. Datos de ejemplo.</figcaption>
+    </figure>
   </div>
 </section>
 
