@@ -13,7 +13,8 @@ Antes de editar, leé:
 - Textos en español de Paraguay con voseo (“contanos”, “tenés”), frases cortas y sin tecnicismos.
 - Colores, tipografías y espaciados: usá solo las variables de `:root` en `assets/css/styles.css`. No agregues colores sueltos.
 - Cada vez que cambies `styles.css` o `main.js`, cambiá el número de `?v=` en sus enlaces de todas las páginas, por ejemplo `?v=20261125` por la fecha del día. Cloudflare les dice a los navegadores que guarden esos archivos 4 horas; sin el número nuevo, una página nueva puede verse con el CSS viejo.
-- El encabezado, con el desplegable "Sistemas", y el pie se repiten en las 11 páginas con diseño. Si cambiás uno, cambialo en todas.
+- El encabezado, con el desplegable "Sistemas", y el pie se repiten en las 18 páginas con diseño. Si cambiás uno, cambialo en todas.
+- Guías de facturación (`guias.html` y los artículos que enlaza): cada dato tributario tiene que salir de una fuente oficial de la DNIT y citarla en el recuadro “Fuentes oficiales”. Si cambiás una guía, actualizá la fecha visible y `dateModified`.
 - Sistemas propios: FenixERP (`fenix.html`), Ñañemu POS, Karu Restaurante y Japuka Dental, cada uno con su color. `factura-pyae.html` y `tu-primer-sistema.html` son solo redirecciones a los nombres actuales: no les agregues contenido.
 - Capturas de los sistemas: nunca publiques datos reales de clientes o emisores (nombre, RUC, teléfono, correo, CDC). Usá datos ficticios o reemplazalos en la imagen antes de publicarla.
 - `404.html` usa rutas absolutas que empiezan con `/`, porque GitHub Pages la sirve desde cualquier dirección. El resto usa rutas relativas.

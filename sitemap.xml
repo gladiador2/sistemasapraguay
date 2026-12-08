@@ -16,9 +16,44 @@
     <priority>0.9</priority>
   </url>
   <url>
+    <loc>https://sistemasparaguay.com.py/estaciones-de-servicio.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.8</priority>
+  </url>
+  <url>
     <loc>https://sistemasparaguay.com.py/guia-sifen.html</loc>
     <lastmod>2026-12-08</lastmod>
     <priority>0.8</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/guias.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/calendario-facturacion-electronica.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/e-kuatiai-o-sistema-de-facturacion.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/que-es-el-kude.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/que-es-el-cdc.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
+  </url>
+  <url>
+    <loc>https://sistemasparaguay.com.py/nota-de-credito-electronica.html</loc>
+    <lastmod>2026-12-08</lastmod>
+    <priority>0.7</priority>
   </url>
   <url>
     <loc>https://sistemasparaguay.com.py/nanemu-pos.html</loc>

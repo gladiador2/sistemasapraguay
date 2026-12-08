@@ -71,6 +71,24 @@ La página se rehízo con material del sistema real: su explicativo, el guion de
 - [ ] Se escribió el 18 de noviembre de 2026 con información de la DNIT. Pedile a tu contador que la revise, sobre todo los pasos para habilitarse y los plazos.
 - [ ] Actualizala cuando la DNIT cambie el calendario de obligados, que hoy llega hasta 2027, o el plazo de 72 horas para enviar una factura. Al actualizarla, cambiá la fecha visible y `dateModified` en sus datos estructurados.
 
+**Guías de facturación** (`guias.html`, `calendario-facturacion-electronica.html`, `e-kuatiai-o-sistema-de-facturacion.html`, `que-es-el-kude.html`, `que-es-el-cdc.html` y `nota-de-credito-electronica.html`)
+
+Se escribieron el 8 de diciembre de 2026 para atraer búsquedas concretas. Sus datos salen de fuentes oficiales:
+
+- **Calendario y prórroga:** las fechas de los grupos 19 a 24, la prórroga y la pérdida del timbrado salen de la Resolución General DNIT n.° 52/2026 (texto oficial).
+- **KuDE, CDC, nota de crédito y plazos:** salen del Manual Técnico de la SIFEN, versión 150, de 2019. Ahí están el KuDE (cap. 13), el CDC (cap. 10), la nota de crédito y la cancelación en 48 horas (cap. 11), y el envío en 72 horas (cap. 6).
+
+Qué revisar:
+
+- [ ] Pedile a tu contador que las revise, sobre todo la nota de crédito, la cancelación y la prórroga.
+- [ ] El Manual Técnico es de 2019. Si la DNIT publica una versión nueva, revisá los plazos y la estructura del CDC.
+- [ ] El calendario cambia con cada resolución nueva. Cuando salga otra, actualizá la tabla, la fecha visible y `dateModified`.
+- [ ] Sin confirmar en una fuente oficial: que la nota de crédito necesite un cliente identificado (evento de nominación) y que sea en la misma moneda que la factura. Viene de guías de terceros que citan el Decreto n.° 872/2023.
+
+**Estaciones de servicio** (`estaciones-de-servicio.html`)
+
+- [ ] Las funciones salen del explicativo y de las capturas de FenixERP: venta por importe, cobro, redondeo de la Ley n.° 1334/98, KuDE en A4 o ticket, caja por turno con cierre ciego y stock en litros. No se promete conexión con surtidores. Si el sistema la tiene, se puede sumar.
+
 **Ñañemu POS** (`nanemu-pos.html`)
 
 - [ ] Requisitos: Windows 10 u 11, 4 GB de RAM y 500 MB libres.

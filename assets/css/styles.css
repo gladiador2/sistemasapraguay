@@ -327,6 +327,18 @@ table { border-collapse: collapse; }
 .prose .card > :first-child { margin-top: 0; }
 /* Recuadro de fuentes en la guía de la SIFEN */
 .guide-note__title { font-family: var(--font-display); font-weight: 700; font-size: 1.25rem; color: var(--tinta); }
+/* Ruta de navegación (migas de pan) de las guías y páginas internas */
+.migas ol { display: flex; flex-wrap: wrap; gap: 6px; margin-bottom: 18px; list-style: none; font-size: var(--fs-sm); color: var(--text-soft); }
+.migas li + li::before { content: "›"; margin-right: 6px; }
+.migas a { color: inherit; }
+.migas a:hover { color: var(--ypacarai-700); }
+.page-hero--product .migas ol { color: var(--hero-text); }
+.page-hero--product .migas a:hover { color: var(--blanco); }
+/* Tabla de texto dentro de una guía (columnas alineadas a la izquierda y sin ancho mínimo) */
+.prose .table-wrap { margin-top: 20px; }
+.compare.compare--texto { min-width: 0; font-size: var(--fs-sm); }
+.compare.compare--texto th, .compare.compare--texto td { padding: 12px 14px; }
+.compare.compare--texto th:not(:first-child), .compare.compare--texto td:not(:first-child) { text-align: left; }
 
 /* 05. Botones, chips y etiquetas ------------------------------------------ */
 .btn {

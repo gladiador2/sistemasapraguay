@@ -15,7 +15,14 @@ Es HTML, CSS y JavaScript puros: sin frameworks, sin paso de compilación y sin 
 ├── index.html                 Inicio
 ├── servicios.html             Servicios en detalle
 ├── fenix.html                 Sistema FenixERP (ventas y facturación electrónica)
+├── estaciones-de-servicio.html  FenixERP para estaciones de servicio
+├── guias.html                 Índice de las guías de facturación electrónica
 ├── guia-sifen.html            Guía de la SIFEN (artículo para atraer búsquedas)
+├── calendario-facturacion-electronica.html  Guía: fechas de la DNIT (RG 52/2026)
+├── e-kuatiai-o-sistema-de-facturacion.html  Guía: e-Kuatia'i o un sistema
+├── que-es-el-kude.html        Guía: el KuDE
+├── que-es-el-cdc.html         Guía: el CDC
+├── nota-de-credito-electronica.html  Guía: la nota de crédito electrónica
 ├── nanemu-pos.html            Sistema Ñañemu POS (punto de venta)
 ├── karu-restaurante.html      Sistema Karu Restaurante (gastronomía)
 ├── japuka-dental.html         Sistema Japuka Dental (clínicas dentales)
@@ -68,7 +75,7 @@ Después abrí http://localhost:8000 en el navegador.
 ## Editar
 
 - **Textos:** editá directamente el `.html` de cada página.
-- **Encabezado y pie:** están repetidos en las 11 páginas con diseño. Si cambiás un enlace del menú, del desplegable "Sistemas" o del pie, cambialo en todas, con buscar y reemplazar. Las dos páginas de redirección no los llevan.
+- **Encabezado y pie:** están repetidos en las 18 páginas con diseño. Si cambiás un enlace del menú, del desplegable "Sistemas" o del pie, cambialo en todas, con buscar y reemplazar. Las dos páginas de redirección no los llevan.
 - **Colores, tipografías y tamaños:** son variables al principio de `assets/css/styles.css`. Por ejemplo, `--ypacarai` es el azul principal.
 - **Después de cambiar `styles.css` o `main.js`:** buscá `?v=` en todos los archivos y reemplazá el número por la fecha del día, por ejemplo `?v=20261125` por `?v=20261203`. Así los navegadores descargan la versión nueva en lugar de usar la que guardaron.
 - **Íconos:** son SVG de [Lucide](https://lucide.dev) pegados en el HTML. Para agregar uno, copiá el SVG desde lucide.dev y ponele `class="icon"`.
