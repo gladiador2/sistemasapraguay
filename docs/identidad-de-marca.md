@@ -90,7 +90,7 @@ Somos **ese amigo que sabe de computadoras y siempre te da una mano**: explica s
 
 | Correcto | Incorrecto |
 |---|---|
-| Factura Pya'e | Factura Pyae, Pya'e Factura |
+| FenixERP (o Fénix, al nombrarlo en una frase) | Fenix ERP, FénixERP, Fenix-ERP |
 | Ñañemu POS | Nanemu POS, Ñemu POS |
 | Karu Restaurante | Karu Restaurant, Karú Restaurante |
 | Japuka Dental | Japuka Tech, Japukadental, Japuká Dental |
@@ -218,18 +218,18 @@ Todos los colores están definidos como variables al principio de `assets/css/st
 
 ## 8. Arquitectura de marca
 
-**Sistemas Paraguay** es la marca madre. Sus sistemas propios forman una familia con una regla de nombre simple: **cada nombre combina una palabra en guaraní con el tipo de producto en castellano.**
+**Sistemas Paraguay** es la marca madre. Sus sistemas propios forman una familia con una regla de nombre simple: **cada nombre combina una palabra en guaraní con el tipo de producto en castellano.** La excepción es **FenixERP**: es el nombre propio del sistema de ventas, el que ya usan su app, su logo y sus clientes.
 
 | Sistema | Qué es | Significado | Color | Ícono | Lema |
 |---|---|---|---|---|---|
-| **Factura Pya'e** | Facturación electrónica con SIFEN | *Pya'e* = rápido | Azul Ypacaraí | Documento con tilde | Rápido. Seguro. Paraguayo. |
+| **FenixERP** | Ventas y facturación electrónica con SIFEN | *Fénix* = Facturación Electrónica Nacional Integrada Express | Azul Ypacaraí | Ave | Vendé, facturá y controlá. |
 | **Ñañemu POS** | Punto de venta para comercios | *Ñañemu* = vendemos | Rojo Pitanga | Local comercial | Simple. Eficiente. Paraguayo. |
 | **Karu Restaurante** | Gestión gastronómica | *Karu* = comer | Amarillo Chipá sobre Tinta | Campana de servicio | Tu restaurante, en buenas manos. |
 | **Japuka Dental** | Gestión de clínicas dentales | *Japuka* = reímos | Verde Tereré | Sonrisa | Tu clínica, con una sonrisa. |
 
 - **Íconos:** mosaico redondeado con el color del sistema y un ícono de línea. Archivos en `assets/img/productos/`.
 - **En el sitio:** cada sistema tiene una tarjeta y un encabezado de página con su color de fondo, el encaje en una esquina y el lema con el hilo tricolor debajo.
-- **Nombres anteriores:** Factura Pya'e reemplaza a Fénix, Ñañemu POS reemplaza a Tu Primer Sistema y Japuka Dental reemplaza a OdontoFlow, el nombre con el que se desarrolló el sistema dental. Las direcciones viejas `fenix.html` y `tu-primer-sistema.html` redirigen a las nuevas.
+- **Nombres anteriores:** en diciembre de 2026, FenixERP recuperó su nombre: en este sitio se había llamado Factura Pya'e, y `factura-pyae.html` ahora redirige a `fenix.html`. Ñañemu POS reemplaza a Tu Primer Sistema (`tu-primer-sistema.html` redirige a su página) y Japuka Dental reemplaza a OdontoFlow, el nombre con el que se desarrolló el sistema dental.
 
 ---
 
@@ -252,7 +252,7 @@ Usala con moderación: su gracia está en que sorprende, no en que se repite.
 
 ### Respuesta fuera de horario
 
-> ¡Hola! Ahora estamos fuera de horario, pero tu mensaje ya nos llegó. Mañana a primera hora te respondemos. Si sos cliente de Factura Pya'e y es urgente, escribí “URGENTE” y te atendemos enseguida.
+> ¡Hola! Ahora estamos fuera de horario, pero tu mensaje ya nos llegó. Mañana a primera hora te respondemos. Si sos cliente de FenixERP y es urgente, escribí “URGENTE” y te atendemos enseguida.
 
 ### Firma de correo
 

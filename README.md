@@ -14,25 +14,28 @@ Es HTML, CSS y JavaScript puros: sin frameworks, sin paso de compilación y sin 
 ```
 ├── index.html                 Inicio
 ├── servicios.html             Servicios en detalle
-├── factura-pyae.html          Sistema Factura Pya'e (facturación electrónica)
+├── fenix.html                 Sistema FenixERP (ventas y facturación electrónica)
 ├── guia-sifen.html            Guía de la SIFEN (artículo para atraer búsquedas)
 ├── nanemu-pos.html            Sistema Ñañemu POS (punto de venta)
 ├── karu-restaurante.html      Sistema Karu Restaurante (gastronomía)
 ├── japuka-dental.html         Sistema Japuka Dental (clínicas dentales)
-├── fenix.html                 Redirige a factura-pyae.html (nombre anterior)
+├── factura-pyae.html          Redirige a fenix.html (nombre que tuvo FenixERP en el sitio)
 ├── tu-primer-sistema.html     Redirige a nanemu-pos.html (nombre anterior)
 ├── nosotros.html              Historia, valores y equipo
 ├── contacto.html              Canales y formulario
 ├── privacidad.html            Política de privacidad
 ├── 404.html                   Página de error (usa rutas que empiezan con "/")
 ├── demos/
-│   └── karu-restaurante.html  Animación interactiva de Karu, incrustada en su página (con ?embed)
+│   ├── karu-restaurante.html  Animación interactiva de Karu, incrustada en su página (con ?embed)
+│   ├── fenix-erp.html         Animación interactiva de FenixERP, incrustada en su página (con ?embed)
+│   └── fenix-erp.mp4          Video de FenixERP (720p, con subtítulos) y su portada fenix-erp-portada.webp
 ├── assets/
 │   ├── css/styles.css         Todos los estilos; los colores y tamaños están al principio
 │   ├── js/main.js             Menú móvil, animaciones, contadores y formulario
 │   └── img/
 │       ├── marca/             Logos, isotipos y encaje de ñandutí (SVG y PNG)
-│       ├── productos/         Íconos de Factura Pya'e, Ñañemu POS y Karu Restaurante
+│       ├── productos/         Íconos de FenixERP, Ñañemu POS, Karu Restaurante y Japuka Dental
+│       ├── fenix-erp/         Capturas de FenixERP, sin datos personales (WebP grande y de 800 px)
 │       ├── japuka-dental/     Capturas de Japuka Dental (WebP de 1440 y 800 px)
 │       ├── karu-restaurante/  Capturas de Karu y fotos de platos (platos/, de Wikimedia Commons)
 │       ├── og-image.png       Imagen al compartir en redes y WhatsApp

@@ -17,7 +17,7 @@ Esta lista dice qué es inventado y dónde está.
 - Correo `comercial@sistemasparaguay.com.py`.
 - WhatsApp **+595 984 935 082**.
 - Servicios: apps móviles, páginas web, ecommerce y SaaS.
-- **Facturación electrónica, hoy Factura Pya'e:** integración con SIFEN y sus seis funciones. Son comunicación con SIFEN, envío y recepción de documentos, panel en tiempo real, respaldos automáticos, multiempresa y sucursales, y soporte 24/7. En el sitio anterior se llamaba Fénix.
+- **FenixERP (Fénix):** el sistema de ventas con facturación electrónica. En el sitio anterior se llamaba Fénix, y en este se llamó Factura Pya'e hasta diciembre de 2026. Las seis funciones del sitio anterior son reales: comunicación con SIFEN, envío y recepción de documentos, panel en tiempo real, respaldos automáticos, multiempresa y sucursales, y soporte 24/7. Las funciones de `fenix.html` salen de su explicativo, del guion del demo y de las capturas.
 - **Punto de venta, hoy Ñañemu POS:** gratis, con punto de venta, inventario, compras, ventas, reportes, clientes y la posibilidad de pasar a facturación electrónica. En el sitio anterior se llamaba Tu Primer Sistema.
 - Números: +500 clientes activos, 98 % de satisfacción, +5 años de experiencia y soporte 24/7. Conviene confirmarlos igual.
 - Horario de lunes a viernes, de 8:00 a 18:00.
@@ -33,7 +33,7 @@ Esta lista dice qué es inventado y dónde está.
 | Equipo | `nosotros.html` | Las seis personas son inventadas. Reemplazá nombres, cargos y descripciones, y si querés, poné fotos en lugar de las iniciales. |
 | Historia y línea de tiempo | `nosotros.html` | Los años 2019, 2020, 2022, 2024 y 2026, y el relato de cómo nació la empresa. Ahora dice que nació en San Juan Nepomuceno, para coincidir con la ubicación real, pero el relato sigue siendo inventado. |
 | Instalador de Ñañemu POS | `nanemu-pos.html` | El botón apunta a `descargas/nanemu-pos-setup.exe`, que no existe. El instalador anterior tampoco estaba en el repositorio. GitHub no acepta archivos de más de 100 MB en el repositorio, así que conviene subirlo a **GitHub Releases** y cambiar el enlace. |
-| Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar, las preguntas frecuentes y la integración con Factura Pya'e (ver la sección de Karu más abajo). |
+| Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar, las preguntas frecuentes y la integración con FenixERP (ver la sección de Karu más abajo). |
 | Política de privacidad | `privacidad.html` | Es un texto modelo. Pedí que la revise un profesional. |
 
 ---
@@ -52,17 +52,19 @@ Esta lista dice qué es inventado y dónde está.
 
 **Nombres de los sistemas**
 
-- [ ] Traducciones del guaraní que muestra el sitio: *pya'e* es “rápido”, *ñañemu* es “vendemos” y *karu* es “comer”. La de *ñañemu* conviene confirmarla con alguien que hable guaraní.
+- [ ] Traducciones del guaraní que muestra el sitio: *ñañemu* es “vendemos”, *karu* es “comer” y *japuka* es “reímos”. Las de *ñañemu* y *japuka* conviene confirmarlas con alguien que hable guaraní.
 - [ ] Ñañemu POS hereda los datos de Tu Primer Sistema: gratis y para Windows. Si el nuevo punto de venta no es gratis, cambiá la etiqueta “Gratis” del inicio y el texto de su página.
-- [ ] Las páginas viejas `fenix.html` y `tu-primer-sistema.html` ahora redirigen a las nuevas. Si se confirma que los nombres viejos no vuelven, pueden quedar así para siempre.
+- [ ] `tu-primer-sistema.html` redirige a Ñañemu POS y `factura-pyae.html` redirige a FenixERP. Pueden quedar así para siempre, para no romper enlaces viejos.
 
-**Factura Pya'e** (`factura-pyae.html`)
+**FenixERP** (`fenix.html`)
 
-- [ ] Envío del KuDE por WhatsApp y correo.
-- [ ] Integración por API. Si no existe, quitá la sección “Para desarrolladores”.
-- [ ] Planes Emprendedor, Pyme y Empresa, con sus límites de 100 y 1.000 documentos. Los precios dicen “A consultar”.
-- [ ] Los cuatro pasos para habilitarse ante la DNIT.
-- [ ] Documentos que emite: factura, nota de crédito, nota de débito, nota de remisión y autofactura.
+La página se rehízo con material del sistema real: su explicativo, el guion del demo y las capturas. Se quitaron dos secciones inventadas de la página de Factura Pya'e: la integración por API (“Para desarrolladores”) y los planes Emprendedor, Pyme y Empresa. Si alguno existe, se puede volver a sumar con datos reales.
+
+- [ ] Capturas (`assets/img/fenix-erp/`): salen de un ambiente real de producción. Solo se usan pantallas sin datos de terceros: inicio, ventas, venta por importe, productos, certificado e historial. En ellas se cambió el nombre del usuario por “Ana Benítez” y el CDC real por uno ficticio. No se publican la configuración, los clientes, el listado de ventas, el KuDE, el comprobante ni el XML, porque muestran el nombre, el RUC y el teléfono del emisor y datos de clientes reales. Para capturas nuevas, conviene un ambiente de prueba con datos ficticios.
+- [ ] Animación “Miralo funcionando” (`demos/fenix-erp.html`, incrustada en `#demo`): es una copia del explicativo con dos cambios. Avisa su alto a la página y usa la voz del navegador, porque todavía no hay locución grabada. Para sumarla, poné los MP3 de ElevenLabs en `demos/audio/escena-1.mp3` … `escena-8.mp3` y cambiá `audFalla=true` por `audFalla=false`. Sus datos son ficticios: MI COMERCIO S.A., RUC 80012345-6, timbrado 12345678 y factura 001-001-0000067.
+- [ ] Video (`demos/fenix-erp.mp4`, 720p, 90 s, 2,6 MB): es la primera versión del explicativo, hecha con Remotion. Tiene subtítulos y no tiene voz, y no coincide del todo con la animación nueva. Si renderizás la versión nueva, reemplazá el archivo y su portada `demos/fenix-erp-portada.webp`.
+- [ ] Los cuatro pasos para empezar siguen siendo de ejemplo.
+- [ ] Envío del KuDE por WhatsApp y correo: no está confirmado, por eso la página no lo promete.
 
 **Guía de la SIFEN** (`guia-sifen.html`)
 
@@ -74,7 +76,7 @@ Esta lista dice qué es inventado y dónde está.
 - [ ] Requisitos: Windows 10 u 11, 4 GB de RAM y 500 MB libres.
 - [ ] Funciona sin internet.
 - [ ] Importación de productos desde Excel.
-- [ ] Migración a Factura Pya'e con productos y clientes.
+- [ ] Migración a FenixERP con productos y clientes.
 
 **Karu Restaurante** (`karu-restaurante.html`)
 
@@ -82,7 +84,7 @@ Esta lista dice qué es inventado y dónde está.
 - [ ] Capturas (`assets/img/karu-restaurante/`): se sacaron del sistema real con una base de demostración aparte. Las mesas, los pedidos, los mozos (Ana Rojas, Luis Gómez), la cajera (Rosa Vera), la administradora (Marta Sosa), los clientes, las reservas (sin teléfonos) y la semana de ventas de los reportes son ficticios. Para regenerarlas, sacalas en 1440 × 900 (el celular en 390 × 844 con el tema Paraguay) y convertílas a WebP de 1440 y 800 px de ancho.
 - [ ] Fotos de los platos (`assets/img/karu-restaurante/platos/` y las que aparecen en las capturas): son de Wikimedia Commons, con licencias libres (CC BY, CC BY-SA y CC0). Los créditos están en la página, debajo de “La carta, con fotos”. Las licencias CC BY-SA piden citar al autor y la licencia: si cambiás una foto, actualizá su crédito. Los precios son de ejemplo.
 - [ ] Demo gratis con la carta del cliente y capacitación en una tarde.
-- [ ] Preguntas frecuentes: “funciona igual en un café de cuatro mesas que en un restaurante con varias sucursales” y la factura con Factura Pya'e. Confirmalo antes de prometerlo.
+- [ ] Preguntas frecuentes: “funciona igual en un café de cuatro mesas que en un restaurante con varias sucursales” y la factura con FenixERP. Confirmalo antes de prometerlo.
 - [ ] Animación “Miralo funcionando” (`demos/karu-restaurante.html`, incrustada en la sección `#demo`): muestra el flujo real del sistema con datos de ejemplo. Las mesas, los platos, los montos, los empleados (Ana, Luis, Rosa, Marta), el RUC 80000000-0, el timbrado 12345678 y el CDC de la factura son ficticios. Es un archivo independiente con los colores y tipografías de la app Karu (Outfit, Inter y JetBrains Mono), no los del sitio. Si el sistema cambia, actualizala.
 
 **Japuka Dental** (`japuka-dental.html`)
@@ -106,7 +108,7 @@ Despensa Ña Rosa, la factura 001-001-0001284 y los montos en guaraníes son dec
 
 - **Redes sociales:** hay un bloque comentado en el pie de cada página, listo para completar.
 - **Fotos reales** del equipo, la oficina y clientes.
-- **Capturas reales** de Factura Pya'e y Ñañemu POS, en lugar de las maquetas.
+- **Capturas reales** de Ñañemu POS, en lugar de las maquetas.
 - **Logos de clientes**, con su permiso.
 - **Calle y número** de la oficina en `contacto.html` y en los datos estructurados de `index.html`. El enlace al mapa ya está.
 - **Formulario con envío directo**, por ejemplo con Formspree, si querés recibir mensajes sin que se abra WhatsApp o el correo.

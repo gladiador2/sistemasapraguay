@@ -453,7 +453,7 @@ a.chip:hover { border-color: var(--ypacarai); color: var(--ypacarai-700); }
 .tile--ink { --tile-bg: var(--tinta); --tile-fg: #fff; }
 .tile--glass { --tile-bg: rgba(255, 255, 255, .1); --tile-fg: var(--chipa); }
 /* Color de cada sistema propio */
-.tile--pyae { --tile-bg: var(--ypacarai); --tile-fg: #fff; }
+.tile--fenix { --tile-bg: var(--ypacarai); --tile-fg: #fff; }
 .tile--nanemu { --tile-bg: var(--pitanga-700); --tile-fg: #fff; }
 .tile--karu { --tile-bg: var(--chipa); --tile-fg: var(--tinta); }
 .tile--japuka { --tile-bg: var(--terere-700); --tile-fg: var(--blanco); }
@@ -983,9 +983,9 @@ body.menu-open { overflow: hidden; }
 .product h3 { font-size: clamp(1.75rem, 1.5rem + .8vw, 2.25rem); margin-top: 24px; color: #fff; }
 .product__desc { margin-top: 6px; color: #fff; font-size: var(--fs-lg); font-weight: 600; }
 .product .nanduti { position: absolute; z-index: -1; width: 400px; right: -150px; top: -150px; opacity: .2; }
-.product--pyae { background: linear-gradient(150deg, #112558 0%, var(--ypacarai-700) 100%); color: #D9E2FC; }
+.product--fenix { background: linear-gradient(150deg, #112558 0%, var(--ypacarai-700) 100%); color: #D9E2FC; }
 .product--nanemu { background: linear-gradient(150deg, #6E180C 0%, #B42D1C 100%); color: #FFE7E2; }
-.product--pyae .tile--pyae { --tile-bg: #fff; --tile-fg: var(--ypacarai); }
+.product--fenix .tile--fenix { --tile-bg: #fff; --tile-fg: var(--ypacarai); }
 .product--nanemu .tile--nanemu { --tile-bg: #fff; --tile-fg: var(--pitanga-700); }
 .product--karu { background: radial-gradient(120% 90% at 100% 0%, rgba(246, 181, 59, .22), transparent 55%), var(--tinta); color: #EFE6D4; }
 .product--japuka { background: linear-gradient(150deg, var(--terere-900) 0%, var(--terere-700) 100%); color: var(--terere-100); }
@@ -1016,6 +1016,10 @@ body.menu-open { overflow: hidden; }
 .demo { max-width: 960px; margin-inline: auto; }
 .demo__frame { display: block; width: 100%; aspect-ratio: 5 / 4; min-height: 420px; border: 0; background: transparent; }
 .demo__more { margin-top: 24px; text-align: center; }
+/* Video del sistema, debajo de la animación (FenixERP) */
+.demo--video { margin-top: 56px; }
+.demo__titulo { margin-bottom: 20px; font-size: var(--fs-h3); text-align: center; }
+.demo__video { display: block; width: 100%; height: auto; border-radius: var(--radius-lg); background: var(--tinta-800); box-shadow: var(--shadow-lg); }
 
 /* Lema de cada sistema con el hilo tricolor debajo */
 .tagline { margin-top: 14px; font-weight: 700; letter-spacing: .01em; }
@@ -1279,10 +1283,10 @@ body.menu-open { overflow: hidden; }
 .page-hero--product .nanduti { width: min(820px, 120vw); right: -240px; top: -220px; opacity: .16; }
 .page-hero--product .hero__trust--light { color: var(--hero-text); }
 .page-hero--product .tagline { color: #fff; }
-.page-hero--pyae { --hero-text: #DCE5FC; background: linear-gradient(150deg, #0F2152 0%, var(--ypacarai-700) 100%); }
+.page-hero--fenix { --hero-text: #DCE5FC; background: linear-gradient(150deg, #0F2152 0%, var(--ypacarai-700) 100%); }
 .page-hero--nanemu { --hero-text: #FFE7E2; background: linear-gradient(150deg, #64150A 0%, #B42D1C 100%); }
 .page-hero--karu { --hero-text: #EFE6D4; background: radial-gradient(90% 80% at 85% 10%, rgba(246, 181, 59, .25), transparent 60%), var(--tinta); }
-.page-hero--product .tile--pyae { --tile-bg: #fff; --tile-fg: var(--ypacarai); }
+.page-hero--product .tile--fenix { --tile-bg: #fff; --tile-fg: var(--ypacarai); }
 .page-hero--product .tile--nanemu { --tile-bg: #fff; --tile-fg: var(--pitanga-700); }
 .page-hero--japuka { --hero-text: var(--terere-100); background: linear-gradient(150deg, var(--terere-900) 0%, var(--terere-700) 100%); }
 .page-hero--product .tile--japuka { --tile-bg: var(--blanco); --tile-fg: var(--terere-700); }
