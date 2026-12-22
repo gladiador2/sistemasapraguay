@@ -32,9 +32,9 @@
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Bricolage+Grotesque:opsz,wght@12..96,500..800&amp;family=Figtree:wght@400..800&amp;display=swap">
 
-  <link rel="stylesheet" href="assets/css/styles.css?v=20261208b">
+  <link rel="stylesheet" href="assets/css/styles.css?v=20261222">
   <script>document.documentElement.classList.add('js');</script>
-  <script src="assets/js/main.js?v=20261208b" defer></script>
+  <script src="assets/js/main.js?v=20261222" defer></script>
   <script type="application/ld+json">
   {
     "@context": "https://schema.org",
@@ -69,7 +69,13 @@
         "openingHoursSpecification": [
           {
             "@type": "OpeningHoursSpecification",
-            "dayOfWeek": ["Monday", "Tuesday", "Wednesday", "Thursday", "Friday"],
+            "dayOfWeek": [
+              "Monday",
+              "Tuesday",
+              "Wednesday",
+              "Thursday",
+              "Friday"
+            ],
             "opens": "08:00",
             "closes": "18:00"
           }
@@ -86,13 +92,62 @@
           "@type": "OfferCatalog",
           "name": "Servicios de software",
           "itemListElement": [
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Facturación electrónica SIFEN", "url": "https://sistemasparaguay.com.py/fenix.html" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Páginas web" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Apps móviles" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Tiendas online" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistemas a medida" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Plataformas SaaS" } },
-            { "@type": "Offer", "itemOffered": { "@type": "Service", "name": "Sistema para clínicas dentales", "url": "https://sistemasparaguay.com.py/japuka-dental.html" } }
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Facturación electrónica SIFEN",
+                "url": "https://sistemasparaguay.com.py/fenix.html"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Páginas web",
+                "url": "https://sistemasparaguay.com.py/servicios.html#paginas-web"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Apps móviles",
+                "url": "https://sistemasparaguay.com.py/servicios.html#apps-moviles"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Tiendas online",
+                "url": "https://sistemasparaguay.com.py/servicios.html#tiendas-online"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Sistemas a medida",
+                "url": "https://sistemasparaguay.com.py/servicios.html#sistemas-a-medida"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Plataformas SaaS",
+                "url": "https://sistemasparaguay.com.py/servicios.html#plataformas-saas"
+              }
+            },
+            {
+              "@type": "Offer",
+              "itemOffered": {
+                "@type": "Service",
+                "name": "Sistema para clínicas dentales",
+                "url": "https://sistemasparaguay.com.py/japuka-dental.html"
+              }
+            }
           ]
         }
       },
@@ -103,45 +158,61 @@
         "name": "Sistemas Paraguay",
         "alternateName": "sistemasparaguay.com.py",
         "inLanguage": "es-PY",
-        "publisher": { "@id": "https://sistemasparaguay.com.py/#empresa" }
+        "publisher": {
+          "@id": "https://sistemasparaguay.com.py/#empresa"
+        }
       },
       {
         "@type": "FAQPage",
         "@id": "https://sistemasparaguay.com.py/#preguntas",
         "url": "https://sistemasparaguay.com.py/",
         "inLanguage": "es-PY",
-        "isPartOf": { "@id": "https://sistemasparaguay.com.py/#sitio" },
-        "about": { "@id": "https://sistemasparaguay.com.py/#empresa" },
+        "isPartOf": {
+          "@id": "https://sistemasparaguay.com.py/#sitio"
+        },
+        "about": {
+          "@id": "https://sistemasparaguay.com.py/#empresa"
+        },
         "mainEntity": [
           {
             "@type": "Question",
             "name": "¿Cuánto cuesta desarrollar mi proyecto?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Depende de lo que necesites. Charlamos sobre tu idea y en 48 horas hábiles te enviamos un presupuesto claro, dividido por etapas y sin compromiso." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende de lo que necesites. Charlamos sobre tu idea y te enviamos un presupuesto claro y sin compromiso."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Cuánto tiempo lleva?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Una página web suele estar lista en 2 a 4 semanas. Una app o un sistema a medida lleva entre 2 y 6 meses, según su tamaño. En la propuesta te damos fechas concretas para cada etapa." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Depende del tamaño del proyecto: una página web lleva mucho menos que una app o un sistema a medida. En la propuesta te damos fechas concretas."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Trabajan con negocios del interior?",
-            "acceptedAnswer": { "@type": "Answer", "text": "¡Claro! Atendemos a todo Paraguay. Nos reunimos por videollamada o WhatsApp y, si hace falta, vamos a visitarte." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "¡Claro! Atendemos a todo Paraguay. Nos reunimos por videollamada o WhatsApp y, si hace falta, vamos a visitarte."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Necesito saber de tecnología?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Para nada, ese es nuestro trabajo. Te explicamos cada paso con palabras simples y capacitamos a tu equipo para que use el sistema con confianza." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Para nada, ese es nuestro trabajo. Te explicamos cada paso con palabras simples y capacitamos a tu equipo para que use el sistema con confianza."
+            }
           },
           {
             "@type": "Question",
             "name": "¿Qué pasa después de la entrega?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Seguimos con vos. Incluimos un período de garantía y ofrecemos planes de soporte y mantenimiento mensuales para que tu sistema esté siempre al día." }
-          },
-          {
-            "@type": "Question",
-            "name": "¿El código y los datos son míos?",
-            "acceptedAnswer": { "@type": "Answer", "text": "Sí. En los desarrollos a medida, el código fuente y la información de tu negocio te pertenecen. Lo dejamos por escrito en el contrato." }
+            "acceptedAnswer": {
+              "@type": "Answer",
+              "text": "Seguimos con vos. Ofrecemos planes de soporte y mantenimiento mensuales para que tu sistema esté siempre al día."
+            }
           }
         ]
       }
@@ -155,13 +226,13 @@
 
 <header class="site-header">
   <div class="container site-header__inner">
-    <a class="brand" href="index.html">
+    <a class="brand" href="./">
       <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="27" fill="#2453D6"/><g fill="none" stroke="#fff" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M50 41.8Q43.37 36.99 50 31.4Q56.63 36.99 50 41.8M57.1 45.9Q57.95 37.76 66.11 40.7Q64.58 49.24 57.1 45.9M57.1 54.1Q64.58 50.76 66.11 59.3Q57.95 62.24 57.1 54.1M50 58.2Q56.63 63.01 50 68.6Q43.37 63.01 50 58.2M42.9 54.1Q42.05 62.24 33.89 59.3Q35.42 50.76 42.9 54.1M42.9 45.9Q35.42 49.24 33.89 40.7Q42.05 37.76 42.9 45.9"/><circle cx="50" cy="50" r="20.2"/><path d="M55.23 30.49L57.97 20.25M64.28 35.72L71.78 28.22M69.51 44.77L79.75 42.03M69.51 55.23L79.75 57.97M64.28 64.28L71.78 71.78M55.23 69.51L57.97 79.75M44.77 69.51L42.03 79.75M35.72 64.28L28.22 71.78M30.49 55.23L20.25 57.97M30.49 44.77L20.25 42.03M35.72 35.72L28.22 28.22M44.77 30.49L42.03 20.25"/><path d="M56.63 25.27Q61.97 29.27 68.1 31.9Q70.73 38.03 74.73 43.37Q73.94 50 74.73 56.63Q70.73 61.97 68.1 68.1Q61.97 70.73 56.63 74.73Q50 73.94 43.37 74.73Q38.03 70.73 31.9 68.1Q29.27 61.97 25.27 56.63Q26.06 50 25.27 43.37Q29.27 38.03 31.9 31.9Q38.03 29.27 43.37 25.27Q50 26.06 56.63 25.27Z"/><path d="M57.97 20.25Q68.3 18.3 71.78 28.22Q81.7 31.7 79.75 42.03Q86.6 50 79.75 57.97Q81.7 68.3 71.78 71.78Q68.3 81.7 57.97 79.75Q50 86.6 42.03 79.75Q31.7 81.7 28.22 71.78Q18.3 68.3 20.25 57.97Q13.4 50 20.25 42.03Q18.3 31.7 28.22 28.22Q31.7 18.3 42.03 20.25Q50 13.4 57.97 20.25Z"/></g><g fill="#fff"><circle cx="50" cy="11.3" r="2.25"/><circle cx="69.35" cy="16.48" r="2.25"/><circle cx="83.52" cy="30.65" r="2.25"/><circle cx="88.7" cy="50" r="2.25"/><circle cx="83.52" cy="69.35" r="2.25"/><circle cx="69.35" cy="83.52" r="2.25"/><circle cx="50" cy="88.7" r="2.25"/><circle cx="30.65" cy="83.52" r="2.25"/><circle cx="16.48" cy="69.35" r="2.25"/><circle cx="11.3" cy="50" r="2.25"/><circle cx="16.48" cy="30.65" r="2.25"/><circle cx="30.65" cy="16.48" r="2.25"/></g><circle cx="50" cy="50" r="6.3" fill="#E5432E" stroke="#fff" stroke-width="2.4000000000000004"/></svg>
       <span class="brand__name"><b>Sistemas</b><span>Paraguay</span></span>
     </a>
     <nav class="nav" aria-label="Principal">
       <ul class="nav__list">
-        <li><a class="nav__link" href="index.html" aria-current="page">Inicio</a></li><li><a class="nav__link" href="servicios.html">Servicios</a></li><li class="nav__item has-menu"><button class="nav__link nav__trigger" type="button" aria-expanded="false" aria-controls="menu-sistemas">Sistemas <svg class="icon nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav__menu" id="menu-sistemas"><ul class="nav__menu-list"><li><a class="nav__product" href="fenix.html"><span class="tile tile--fenix tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></svg></span><span><b>FenixERP</b><small>Ventas y facturación con SIFEN</small></span></a></li><li><a class="nav__product" href="nanemu-pos.html"><span class="tile tile--nanemu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><b>Ñañemu POS</b><small>Punto de venta para tu comercio</small></span></a></li><li><a class="nav__product" href="karu-restaurante.html"><span class="tile tile--karu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"/><path d="M20 16a8 8 0 1 0-16 0"/><path d="M12 4v4"/><path d="M10 4h4"/></svg></span><span><b>Karu Restaurante</b><small>Gestión gastronómica completa</small></span></a></li><li><a class="nav__product" href="japuka-dental.html"><span class="tile tile--japuka tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span><span><b>Japuka Dental</b><small>Gestión de clínicas dentales</small></span></a></li></ul></div></li><li><a class="nav__link" href="nosotros.html">Nosotros</a></li><li><a class="nav__link" href="contacto.html">Contacto</a></li>
+        <li><a class="nav__link" href="./" aria-current="page">Inicio</a></li><li><a class="nav__link" href="servicios.html">Servicios</a></li><li class="nav__item has-menu"><button class="nav__link nav__trigger" type="button" aria-expanded="false" aria-controls="menu-sistemas">Sistemas <svg class="icon nav__chevron" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></button><div class="nav__menu" id="menu-sistemas"><ul class="nav__menu-list"><li><a class="nav__product" href="fenix.html"><span class="tile tile--fenix tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></svg></span><span><b>FenixERP</b><small>Ventas y facturación con SIFEN</small></span></a></li><li><a class="nav__product" href="nanemu-pos.html"><span class="tile tile--nanemu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><b>Ñañemu POS</b><small>Punto de venta para tu comercio</small></span></a></li><li><a class="nav__product" href="karu-restaurante.html"><span class="tile tile--karu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"/><path d="M20 16a8 8 0 1 0-16 0"/><path d="M12 4v4"/><path d="M10 4h4"/></svg></span><span><b>Karu Restaurante</b><small>Gestión gastronómica completa</small></span></a></li><li><a class="nav__product" href="japuka-dental.html"><span class="tile tile--japuka tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span><span><b>Japuka Dental</b><small>Gestión de clínicas dentales</small></span></a></li></ul></div></li><li><a class="nav__link" href="nosotros.html">Nosotros</a></li><li><a class="nav__link" href="contacto.html">Contacto</a></li>
       </ul>
     </nav>
     <div class="header-actions">
@@ -173,7 +244,7 @@
 <div class="mobile-menu" id="menu-movil">
   <nav aria-label="Menú para celulares">
     <ul class="mobile-menu__list">
-      <li><a class="mobile-menu__link" href="index.html" aria-current="page">Inicio <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="mobile-menu__link" href="servicios.html">Servicios <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li class="mobile-menu__group"><span class="mobile-menu__label">Sistemas</span><ul class="mobile-menu__products"><li><a class="mobile-menu__product" href="fenix.html"><span class="tile tile--fenix tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></svg></span><span><b>FenixERP</b><small>Ventas y facturación con SIFEN</small></span></a></li><li><a class="mobile-menu__product" href="nanemu-pos.html"><span class="tile tile--nanemu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><b>Ñañemu POS</b><small>Punto de venta para tu comercio</small></span></a></li><li><a class="mobile-menu__product" href="karu-restaurante.html"><span class="tile tile--karu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"/><path d="M20 16a8 8 0 1 0-16 0"/><path d="M12 4v4"/><path d="M10 4h4"/></svg></span><span><b>Karu Restaurante</b><small>Gestión gastronómica completa</small></span></a></li><li><a class="mobile-menu__product" href="japuka-dental.html"><span class="tile tile--japuka tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span><span><b>Japuka Dental</b><small>Gestión de clínicas dentales</small></span></a></li></ul></li><li><a class="mobile-menu__link" href="nosotros.html">Nosotros <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="mobile-menu__link" href="contacto.html">Contacto <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
+      <li><a class="mobile-menu__link" href="./" aria-current="page">Inicio <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="mobile-menu__link" href="servicios.html">Servicios <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li class="mobile-menu__group"><span class="mobile-menu__label">Sistemas</span><ul class="mobile-menu__products"><li><a class="mobile-menu__product" href="fenix.html"><span class="tile tile--fenix tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M16 7h.01"/><path d="M3.4 18H12a8 8 0 0 0 8-8V7a4 4 0 0 0-7.28-2.3L2 20"/><path d="m20 7 2 .5-2 .5"/><path d="M10 18v3"/><path d="M14 17.75V21"/><path d="M7 18a6 6 0 0 0 3.84-10.61"/></svg></span><span><b>FenixERP</b><small>Ventas y facturación con SIFEN</small></span></a></li><li><a class="mobile-menu__product" href="nanemu-pos.html"><span class="tile tile--nanemu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M15 21v-5a1 1 0 0 0-1-1h-4a1 1 0 0 0-1 1v5"/><path d="M17.774 10.31a1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.451 0 1.12 1.12 0 0 0-1.548 0 2.5 2.5 0 0 1-3.452 0 1.12 1.12 0 0 0-1.549 0 2.5 2.5 0 0 1-3.77-3.248l2.889-4.184A2 2 0 0 1 7 2h10a2 2 0 0 1 1.653.873l2.895 4.192a2.5 2.5 0 0 1-3.774 3.244"/><path d="M4 10.95V19a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8.05"/></svg></span><span><b>Ñañemu POS</b><small>Punto de venta para tu comercio</small></span></a></li><li><a class="mobile-menu__product" href="karu-restaurante.html"><span class="tile tile--karu tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3 20a1 1 0 0 1-1-1v-1a2 2 0 0 1 2-2h16a2 2 0 0 1 2 2v1a1 1 0 0 1-1 1Z"/><path d="M20 16a8 8 0 1 0-16 0"/><path d="M12 4v4"/><path d="M10 4h4"/></svg></span><span><b>Karu Restaurante</b><small>Gestión gastronómica completa</small></span></a></li><li><a class="mobile-menu__product" href="japuka-dental.html"><span class="tile tile--japuka tile--sm"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><circle cx="12" cy="12" r="10"/><path d="M8 14s1.5 2 4 2 4-2 4-2"/><line x1="9" x2="9.01" y1="9" y2="9"/><line x1="15" x2="15.01" y1="9" y2="9"/></svg></span><span><b>Japuka Dental</b><small>Gestión de clínicas dentales</small></span></a></li></ul></li><li><a class="mobile-menu__link" href="nosotros.html">Nosotros <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li><li><a class="mobile-menu__link" href="contacto.html">Contacto <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a></li>
     </ul>
   </nav>
   <div class="mobile-menu__actions">
@@ -355,7 +426,7 @@
       <article class="card card--hover" data-reveal style="--delay:.16s">
         <span class="tile tile--ink"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M13 16H8"/><path d="M14 8H8"/><path d="M16 12H8"/><path d="M4 3a1 1 0 0 1 1-1 1.3 1.3 0 0 1 .7.2l.933.6a1.3 1.3 0 0 0 1.4 0l.934-.6a1.3 1.3 0 0 1 1.4 0l.933.6a1.3 1.3 0 0 0 1.4 0l.933-.6a1.3 1.3 0 0 1 1.4 0l.934.6a1.3 1.3 0 0 0 1.4 0l.933-.6A1.3 1.3 0 0 1 19 2a1 1 0 0 1 1 1v18a1 1 0 0 1-1 1 1.3 1.3 0 0 1-.7-.2l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.934.6a1.3 1.3 0 0 1-1.4 0l-.933-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-1.4 0l-.934-.6a1.3 1.3 0 0 0-1.4 0l-.933.6a1.3 1.3 0 0 1-.7.2 1 1 0 0 1-1-1z"/></svg></span>
         <h3>Facturación electrónica</h3>
-        <p>Emití comprobantes válidos ante la SIFEN con FenixERP, o conectá tu sistema actual con nuestra integración.</p>
+        <p>Emití comprobantes válidos ante la SIFEN con FenixERP, junto con tus ventas, tu caja y tu stock.</p>
         <a class="link-arrow card__link" href="fenix.html">Conocé FenixERP <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
       </article>
     </div>
@@ -417,8 +488,8 @@
         <p class="product__desc">Gestión gastronómica completa</p>
         <p class="tagline">Tu restaurante, en buenas manos.</p>
         <ul class="checks checks--light">
-          <li>Mesas, comandas y delivery</li>
-          <li>Carta digital con código QR</li>
+          <li>Mesas, comandas y pantalla de cocina</li>
+          <li>Caja, cuentas divididas y reservas</li>
           <li>Factura electrónica incluida</li>
         </ul>
         <div class="product__actions">
@@ -475,7 +546,7 @@
       <li class="card step" data-reveal style="--delay:.16s">
         <div class="step__top"><span class="step__num">3</span><span class="tile"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m18 16 4-4-4-4"/><path d="m6 8-4 4 4 4"/><path d="m14.5 4-5 16"/></svg></span></div>
         <h3>Tejemos</h3>
-        <p>Programamos en etapas cortas. Cada dos semanas ves avances reales y nos das tu opinión.</p>
+        <p>Programamos en etapas cortas. Ves avances reales y nos das tu opinión.</p>
       </li>
       <li class="card step" data-reveal style="--delay:.24s">
         <div class="step__top"><span class="step__num">4</span><span class="tile tile--green"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"/></svg></span></div>
@@ -487,7 +558,7 @@
 </section>
 
 <!-- ============================ POR QUÉ + NÚMEROS ============================ -->
-<!-- [EJEMPLO] Los números vienen del sitio anterior: confirmalos antes de publicar. -->
+<!-- Los números vienen del sitio anterior. Si cambian, actualizalos acá. -->
 <section class="section section--ink" aria-labelledby="porque-titulo">
   <svg class="nanduti nanduti--white nanduti--spin why__deco" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><use href="#nanduti"></use></svg>
   <div class="container">
@@ -497,7 +568,7 @@
         <h2 id="porque-titulo" class="why__title">Tecnología que se entiende, con gente que te entiende</h2>
         <p class="lead why__lead">Somos paraguayos, conocemos cómo se trabaja acá y nos encanta explicar las cosas fácil. Por eso cientos de negocios ya confían en nosotros.</p>
         <div class="cluster mt-32">
-          <a class="btn btn--light" href="nosotros.html">Conocé al equipo <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
+          <a class="btn btn--light" href="nosotros.html">Conocenos <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></svg></a>
         </div>
       </div>
       <div class="grid grid--4">
@@ -509,7 +580,7 @@
         <div class="card card--glass" data-reveal style="--delay:.08s">
           <span class="tile tile--glass"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M3.85 8.62a4 4 0 0 1 4.78-4.77 4 4 0 0 1 6.74 0 4 4 0 0 1 4.78 4.78 4 4 0 0 1 0 6.74 4 4 0 0 1-4.77 4.78 4 4 0 0 1-6.75 0 4 4 0 0 1-4.78-4.77 4 4 0 0 1 0-6.76Z"/><path d="m16 9-5.5 5.5L8 12"/></svg></span>
           <h3>Precios transparentes</h3>
-          <p>Presupuestos por etapas, sin costos ocultos ni sorpresas a fin de mes.</p>
+          <p>Presupuestos claros, sin costos ocultos ni sorpresas a fin de mes.</p>
         </div>
         <div class="card card--glass" data-reveal style="--delay:.16s">
           <span class="tile tile--glass"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M19.414 14.414C21 12.828 22 11.5 22 9.5a5.5 5.5 0 0 0-9.591-3.676.6.6 0 0 1-.818.001A5.5 5.5 0 0 0 2 9.5c0 2.3 1.5 4 3 5.5l5.535 5.362a2 2 0 0 0 2.879.052 2.12 2.12 0 0 0-.004-3 2.124 2.124 0 1 0 3-3 2.124 2.124 0 0 0 3.004 0 2 2 0 0 0 0-2.828l-1.881-1.882a2.41 2.41 0 0 0-3.409 0l-1.71 1.71a2 2 0 0 1-2.828 0 2 2 0 0 1 0-2.828l2.823-2.762"/></svg></span>
@@ -532,34 +603,6 @@
   </div>
 </section>
 
-<!-- ============================ TESTIMONIOS ============================ -->
-<!-- [EJEMPLO] Testimonios ficticios. Reemplazalos por testimonios reales, con permiso de cada cliente, antes de publicar. -->
-<section class="section" id="testimonios" aria-labelledby="testimonios-titulo">
-  <div class="container">
-    <div class="section-head section-head--center" data-reveal>
-      <p class="eyebrow">Lo que dicen nuestros clientes</p>
-      <h2 id="testimonios-titulo">Clientes que se volvieron amigos</h2>
-    </div>
-    <div class="grid grid--3 grid--3-fixed">
-      <figure class="card quote" data-reveal>
-        <div class="quote__stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
-        <blockquote><p>“Antes facturábamos a mano y perdíamos horas. Con FenixERP emitimos facturas electrónicas en segundos, y el equipo nos acompañó en todo el proceso con la DNIT.”</p></blockquote>
-        <figcaption><span class="avatar" aria-hidden="true">LB</span><span class="quote__who"><b>Laura Benítez</b><span>Administradora · Distribuidora en Luque</span></span></figcaption>
-      </figure>
-      <figure class="card quote" data-reveal style="--delay:.08s">
-        <div class="quote__stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
-        <blockquote><p>“Nos hicieron la tienda online en tres semanas. Lo mejor es que te explican todo sin tecnicismos y te contestan rapidito por WhatsApp.”</p></blockquote>
-        <figcaption><span class="avatar avatar--red" aria-hidden="true">DF</span><span class="quote__who"><b>Diego Fernández</b><span>Dueño · Tienda deportiva en Encarnación</span></span></figcaption>
-      </figure>
-      <figure class="card quote" data-reveal style="--delay:.16s">
-        <div class="quote__stars" role="img" aria-label="5 de 5 estrellas"><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg><svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M11.525 2.295a.53.53 0 0 1 .95 0l2.31 4.679a2.123 2.123 0 0 0 1.595 1.16l5.166.756a.53.53 0 0 1 .294.904l-3.736 3.638a2.123 2.123 0 0 0-.611 1.878l.882 5.14a.53.53 0 0 1-.771.56l-4.618-2.428a2.122 2.122 0 0 0-1.973 0L6.396 21.01a.53.53 0 0 1-.77-.56l.881-5.139a2.122 2.122 0 0 0-.611-1.879L2.16 9.795a.53.53 0 0 1 .294-.906l5.165-.755a2.122 2.122 0 0 0 1.597-1.16z"/></svg></div>
-        <blockquote><p>“Empezamos con Ñañemu POS en la despensa y, cuando crecimos, sumamos FenixERP sin perder ningún dato. ¡Recomendadísimos!”</p></blockquote>
-        <figcaption><span class="avatar avatar--green" aria-hidden="true">RG</span><span class="quote__who"><b>Rosa Giménez</b><span>Despensa en San Lorenzo</span></span></figcaption>
-      </figure>
-    </div>
-  </div>
-</section>
-
 <!-- ============================ PREGUNTAS ============================ -->
 <section class="section section--white" id="preguntas" aria-labelledby="faq-titulo">
   <div class="container">
@@ -570,11 +613,11 @@
     <div class="faq" data-reveal>
       <details>
         <summary>¿Cuánto cuesta desarrollar mi proyecto? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="faq__answer"><p>Depende de lo que necesites. Charlamos sobre tu idea y en 48 horas hábiles te enviamos un presupuesto claro, dividido por etapas y sin compromiso.</p></div>
+        <div class="faq__answer"><p>Depende de lo que necesites. Charlamos sobre tu idea y te enviamos un presupuesto claro y sin compromiso.</p></div>
       </details>
       <details>
         <summary>¿Cuánto tiempo lleva? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="faq__answer"><p>Una página web suele estar lista en 2 a 4 semanas. Una app o un sistema a medida lleva entre 2 y 6 meses, según su tamaño. En la propuesta te damos fechas concretas para cada etapa.</p></div>
+        <div class="faq__answer"><p>Depende del tamaño del proyecto: una página web lleva mucho menos que una app o un sistema a medida. En la propuesta te damos fechas concretas.</p></div>
       </details>
       <details>
         <summary>¿Trabajan con negocios del interior? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
@@ -586,11 +629,7 @@
       </details>
       <details>
         <summary>¿Qué pasa después de la entrega? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="faq__answer"><p>Seguimos con vos. Incluimos un período de garantía y ofrecemos planes de soporte y mantenimiento mensuales para que tu sistema esté siempre al día.</p></div>
-      </details>
-      <details>
-        <summary>¿El código y los datos son míos? <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m6 9 6 6 6-6"/></svg></summary>
-        <div class="faq__answer"><p>Sí. En los desarrollos a medida, el código fuente y la información de tu negocio te pertenecen. Lo dejamos por escrito en el contrato.</p></div>
+        <div class="faq__answer"><p>Seguimos con vos. Ofrecemos planes de soporte y mantenimiento mensuales para que tu sistema esté siempre al día.</p></div>
       </details>
     </div>
   </div>
@@ -604,7 +643,7 @@
       <svg class="nanduti nanduti--white" viewBox="0 0 200 200" aria-hidden="true" focusable="false"><use href="#nanduti"></use></svg>
       <p class="eyebrow eyebrow--light">¿Jaha? ¡Vamos!</p>
       <h2 id="cta-titulo">Contanos tu idea y la tejemos juntos</h2>
-      <p>La primera charla es gratis y sin compromiso. Escribinos por WhatsApp o completá el formulario, y te respondemos el mismo día hábil.</p>
+      <p>La primera charla es gratis y sin compromiso. Escribinos por WhatsApp o completá el formulario.</p>
       <div class="cta__actions cta__actions--nudge">
         <div class="nudge-wrap">
           <!-- Nota en jopará: "Ejopy pépe" quiere decir "apretá ahí". -->
@@ -627,7 +666,7 @@
   <div class="container">
     <div class="footer__grid">
       <div class="footer__about">
-        <a class="brand brand--light" href="index.html">
+        <a class="brand brand--light" href="./">
           <svg class="brand__mark" viewBox="0 0 100 100" aria-hidden="true" focusable="false"><rect width="100" height="100" rx="27" fill="#2453D6"/><g fill="none" stroke="#fff" stroke-width="3.0" stroke-linecap="round" stroke-linejoin="round"><path d="M50 41.8Q43.37 36.99 50 31.4Q56.63 36.99 50 41.8M57.1 45.9Q57.95 37.76 66.11 40.7Q64.58 49.24 57.1 45.9M57.1 54.1Q64.58 50.76 66.11 59.3Q57.95 62.24 57.1 54.1M50 58.2Q56.63 63.01 50 68.6Q43.37 63.01 50 58.2M42.9 54.1Q42.05 62.24 33.89 59.3Q35.42 50.76 42.9 54.1M42.9 45.9Q35.42 49.24 33.89 40.7Q42.05 37.76 42.9 45.9"/><circle cx="50" cy="50" r="20.2"/><path d="M55.23 30.49L57.97 20.25M64.28 35.72L71.78 28.22M69.51 44.77L79.75 42.03M69.51 55.23L79.75 57.97M64.28 64.28L71.78 71.78M55.23 69.51L57.97 79.75M44.77 69.51L42.03 79.75M35.72 64.28L28.22 71.78M30.49 55.23L20.25 57.97M30.49 44.77L20.25 42.03M35.72 35.72L28.22 28.22M44.77 30.49L42.03 20.25"/><path d="M56.63 25.27Q61.97 29.27 68.1 31.9Q70.73 38.03 74.73 43.37Q73.94 50 74.73 56.63Q70.73 61.97 68.1 68.1Q61.97 70.73 56.63 74.73Q50 73.94 43.37 74.73Q38.03 70.73 31.9 68.1Q29.27 61.97 25.27 56.63Q26.06 50 25.27 43.37Q29.27 38.03 31.9 31.9Q38.03 29.27 43.37 25.27Q50 26.06 56.63 25.27Z"/><path d="M57.97 20.25Q68.3 18.3 71.78 28.22Q81.7 31.7 79.75 42.03Q86.6 50 79.75 57.97Q81.7 68.3 71.78 71.78Q68.3 81.7 57.97 79.75Q50 86.6 42.03 79.75Q31.7 81.7 28.22 71.78Q18.3 68.3 20.25 57.97Q13.4 50 20.25 42.03Q18.3 31.7 28.22 28.22Q31.7 18.3 42.03 20.25Q50 13.4 57.97 20.25Z"/></g><g fill="#fff"><circle cx="50" cy="11.3" r="2.25"/><circle cx="69.35" cy="16.48" r="2.25"/><circle cx="83.52" cy="30.65" r="2.25"/><circle cx="88.7" cy="50" r="2.25"/><circle cx="83.52" cy="69.35" r="2.25"/><circle cx="69.35" cy="83.52" r="2.25"/><circle cx="50" cy="88.7" r="2.25"/><circle cx="30.65" cy="83.52" r="2.25"/><circle cx="16.48" cy="69.35" r="2.25"/><circle cx="11.3" cy="50" r="2.25"/><circle cx="16.48" cy="30.65" r="2.25"/><circle cx="30.65" cy="16.48" r="2.25"/></g><circle cx="50" cy="50" r="6.3" fill="#E5432E" stroke="#fff" stroke-width="2.4000000000000004"/></svg>
           <span class="brand__name"><b>Sistemas</b><span>Paraguay</span></span>
         </a>
@@ -664,7 +703,7 @@
         <ul class="footer__links">
           <li><a href="nosotros.html">Nosotros</a></li>
           <li><a href="contacto.html">Contacto</a></li>
-          <li><a href="index.html#preguntas">Preguntas frecuentes</a></li>
+          <li><a href="./#preguntas">Preguntas frecuentes</a></li>
           <li><a href="privacidad.html">Política de privacidad</a></li>
         </ul>
       </div>

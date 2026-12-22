@@ -207,6 +207,7 @@ Todos los colores están definidos como variables al principio de `assets/css/st
   - Como textura de fondo, va entre 6 % y 20 % de opacidad, sobre todo en las esquinas de tarjetas y secciones. Puede girar muy despacio en pantallas.
   - Como pieza protagonista, va en blanco sobre azul marino a opacidad completa, como en la sección “¿Por qué el ñandutí?”.
   - Archivos: `assets/img/marca/nanduti-encaje.svg` en azul y `nanduti-encaje-blanco.svg` en blanco.
+- **Movimiento.** Todo se mueve como se teje: el encaje aparece desde el centro hacia afuera y los hilos se dibujan de izquierda a derecha. Cada animación ocurre una sola vez, no demora la lectura y se apaga con “reducir movimiento”. Están en la sección 16 de `styles.css`.
 - **Hilo dibujado a mano.** Subrayado rojo para resaltar de 2 a 4 palabras clave de un titular. Uno por pantalla, como máximo.
 - **Hilo tricolor.** Rojo, blanco y azul, solo como una línea fina, por ejemplo en el pie de página o la imagen para redes. No usamos la bandera ni el escudo completos.
 - **Íconos.** Librería Lucide (licencia ISC): trazo de 2 px y puntas redondeadas, dentro de mosaicos de color de 56 px con esquinas de 18 px.

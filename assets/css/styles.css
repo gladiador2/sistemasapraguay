@@ -101,6 +101,7 @@
 
   --ease: cubic-bezier(.22, .8, .3, 1);
   --ease-bounce: cubic-bezier(.34, 1.56, .64, 1);
+  --ease-tejer: cubic-bezier(.77, 0, .175, 1);   /* El hilo que se teje: arranca y termina suave */
 }
 
 /* 02. Base y reseteo ------------------------------------------------------- */
@@ -1764,7 +1765,64 @@ body.menu-open .wa-widget { display: none; }
 }
 .js [data-reveal].is-visible { opacity: 1; transform: none; }
 
+/* El ñandutí se teje: el encaje aparece desde el centro hacia afuera y los hilos se dibujan.
+   Todo ocurre una sola vez. main.js agrega .por-tejer (escondido) y .tejido (dibujado)
+   a lo que está más abajo en la página; si el script no carga, todo se ve completo. */
+@keyframes tejer { from { clip-path: circle(0%); } to { clip-path: circle(75%); } }
+@keyframes hilo { from { clip-path: inset(-20% 100% -20% 0); } to { clip-path: inset(-20% 0 -20% 0); } }
+@keyframes asomar { from { opacity: 0; transform: translateY(12px); } }
+@keyframes subir { from { transform: translateY(18px); } }
+@keyframes crecer { from { clip-path: inset(100% 0 -2em 0); } to { clip-path: inset(0 0 -2em 0); } }
+@keyframes sellar { from { opacity: 0; transform: rotate(-5deg) scale(1.3); } }
+
+/* Entrada de cada página. El título queda quieto para que se lea al instante. */
+.hero .nanduti, .page-hero .nanduti, .not-found__art { animation: tejer 1.8s var(--ease-tejer) both; }
+.hero .nanduti--spin, .page-hero .nanduti--spin { animation: tejer 1.8s var(--ease-tejer) both, spin 160s linear infinite; }
+.thread::after { animation: hilo .9s var(--ease-tejer) .35s both; }
+.page-hero .tagline::after { animation: hilo .7s var(--ease-tejer) .35s both; }
+.hero__lead, .page-hero .lead { animation: asomar .6s var(--ease) .06s both; }
+.hero__actions, .page-hero__actions, .page-hero .quick-nav { animation: asomar .5s var(--ease) .16s both; }
+.hero__trust, .product-hero__note { animation: asomar .5s var(--ease) .23s both; }
+.hero__systems, .hero__products { animation: asomar .5s var(--ease) .28s both; }
+.mock-browser, .page-hero__visual:not([data-reveal]) { animation: subir .8s var(--ease) both; }
+
+/* Panel de ventas del inicio: las barras crecen y la última, "Hoy", cierra el movimiento */
+.mock-bars span { animation: crecer .7s var(--ease) both; }
+.mock-bars span:nth-child(1) { animation-delay: .3s; }
+.mock-bars span:nth-child(2) { animation-delay: .37s; }
+.mock-bars span:nth-child(3) { animation-delay: .43s; }
+.mock-bars span:nth-child(4) { animation-delay: .48s; }
+.mock-bars span:nth-child(5) { animation-delay: .52s; }
+.mock-bars span:nth-child(6) { animation-delay: .55s; }
+.mock-bars span:nth-child(7) { animation-delay: .66s; }
+
+/* Al bajar por la página */
+.nanduti.por-tejer { clip-path: circle(0%); }
+.nanduti.tejido { clip-path: circle(75%); transition: clip-path 1.6s var(--ease-tejer); }
+.lace-frame .nanduti.tejido { transition-duration: 2.4s; }
+.steps.por-tejer::before { clip-path: inset(0 100% 0 0); }
+.steps.tejido::before { clip-path: inset(0); transition: clip-path 1.4s var(--ease-tejer) .2s; }
+.mock-invoice.por-tejer .stamp { opacity: 0; }
+.mock-invoice.tejido .stamp { animation: sellar .4s var(--ease) .55s both; }
+
+/* Preguntas frecuentes: la respuesta se despliega (en navegadores que lo permiten) */
+@supports (interpolate-size: allow-keywords) {
+  .faq { interpolate-size: allow-keywords; }
+  .faq details::details-content {
+    height: 0;
+    overflow: clip;
+    opacity: 0;
+    transition: height .25s var(--ease), opacity .25s var(--ease), content-visibility .25s allow-discrete;
+  }
+  .faq details[open]::details-content { height: auto; opacity: 1; }
+}
+
+/* Paso suave de una página a otra (en navegadores que lo permiten) */
+@view-transition { navigation: auto; }
+::view-transition-old(root), ::view-transition-new(root) { animation-duration: .2s; }
+
 @media (prefers-reduced-motion: reduce) {
+  @view-transition { navigation: none; }
   html { scroll-behavior: auto; }
   /* Sin movimiento: los cambios de estado son instantáneos */
   *, *::before, *::after {

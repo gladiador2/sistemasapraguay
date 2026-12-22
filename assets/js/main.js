@@ -60,6 +60,32 @@
     revealItems.forEach(function (item) { item.classList.add('is-visible'); });
   }
 
+  /* El ñandutí se teje cuando su sección entra en pantalla ------------------- */
+  /* Solo se esconde lo que todavía está más abajo; lo visible no parpadea.     */
+  if (!reduceMotion && 'IntersectionObserver' in window) {
+    var weaveGroups = [];
+    var weaveObserver = new IntersectionObserver(function (entries) {
+      entries.forEach(function (entry) {
+        if (!entry.isIntersecting) return;
+        weaveObserver.unobserve(entry.target);
+        weaveGroups.forEach(function (group) {
+          if (group.area !== entry.target) return;
+          group.item.classList.add('tejido');
+          group.item.classList.remove('por-tejer');
+        });
+      });
+    }, { rootMargin: '0px 0px -15% 0px' });
+    document.querySelectorAll('.nanduti, .steps, .mock-invoice').forEach(function (item) {
+      if (item.closest('.hero, .page-hero')) return;
+      // El encaje suele salirse de su sección: se observa la sección, no el dibujo.
+      var area = item.classList.contains('nanduti') ? item.parentElement : item;
+      if (area.getBoundingClientRect().top < window.innerHeight) return;
+      item.classList.add('por-tejer');
+      weaveGroups.push({ area: area, item: item });
+      weaveObserver.observe(area);
+    });
+  }
+
   /* Contadores animados (el HTML ya trae el número final) -------------------- */
   var counters = document.querySelectorAll('[data-count]');
   function formatNumber(value) {

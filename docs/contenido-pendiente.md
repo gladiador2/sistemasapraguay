@@ -28,27 +28,29 @@ Esta lista dice qué es inventado y dónde está.
 
 | Qué | Dónde | Detalle |
 |---|---|---|
-| Testimonios | `index.html` | Laura Benítez, Diego Fernández y Rosa Giménez son inventados. Usá testimonios reales, con permiso del cliente, o quitá la sección. |
-| Casos de éxito | `servicios.html` | Los tres proyectos y sus resultados (−60 %, ×3 y −45 %) son inventados. |
-| Equipo | `nosotros.html` | Las seis personas son inventadas. Reemplazá nombres, cargos y descripciones, y si querés, poné fotos en lugar de las iniciales. |
-| Historia y línea de tiempo | `nosotros.html` | Los años 2019, 2020, 2022, 2024 y 2026, y el relato de cómo nació la empresa. Ahora dice que nació en San Juan Nepomuceno, para coincidir con la ubicación real, pero el relato sigue siendo inventado. |
-| Instalador de Ñañemu POS | `nanemu-pos.html` | El botón apunta a `descargas/nanemu-pos-setup.exe`, que no existe. El instalador anterior tampoco estaba en el repositorio. GitHub no acepta archivos de más de 100 MB en el repositorio, así que conviene subirlo a **GitHub Releases** y cambiar el enlace. |
-| Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar, las preguntas frecuentes y la integración con FenixERP (ver la sección de Karu más abajo). |
+| Instalador de Ñañemu POS | `nanemu-pos.html` | Todavía no está. El `instalador.exe` que se recibió el 22 de diciembre de 2026 es el de **FenixERP** 1.0.0, no el de Ñañemu POS. Mientras tanto, los botones piden el instalador por WhatsApp. GitHub no acepta archivos de más de 100 MB en el repositorio: el instalador va en **GitHub Releases**, y `.gitignore` excluye los `.exe`. |
+| Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar. |
 | Política de privacidad | `privacidad.html` | Es un texto modelo. Pedí que la revise un profesional. |
+
+---
+
+## Lo que se quitó el 22 de diciembre de 2026
+
+Era contenido inventado. Se puede volver a sumar cuando haya datos reales:
+
+- **Inicio:** testimonios, plazos, período de garantía y propiedad del código.
+- **Servicios:** casos de éxito, plazos, tecnologías y disponibilidad del 99,9 %.
+- **Nosotros:** equipo, historia con fechas y atención en guaraní.
+- **Contacto:** horario de los sábados, tiempos de respuesta y atención presencial con cita previa.
+- **Ñañemu POS:** requisitos, uso sin internet, importación desde Excel y migración a FenixERP (también en `fenix.html`).
+- **Karu Restaurante:** capacitación en una tarde y varias sucursales. En el inicio, también delivery y carta con QR.
+
+Los estilos de testimonios, casos, equipo y línea de tiempo siguen en `styles.css`, listos para usar.
 
 ---
 
 ## 🟡 Confirmar (inventado, pero plausible)
 
-**Atención y plazos**
-
-- [ ] Atención en guaraní y jopará (valor “Cercanía” en `nosotros.html`).
-- [ ] Horario de los sábados, de 8:00 a 12:00 (`contacto.html`).
-- [ ] Tiempos de respuesta: “el mismo día hábil”, “en 48 horas hábiles” y “menos de 24 horas hábiles”.
-- [ ] Atención presencial con cita previa en San Juan Nepomuceno.
-- [ ] Plazos estimados de cada servicio (`servicios.html`).
-- [ ] Lista de tecnologías que usa el equipo (`servicios.html`).
-- [ ] Preguntas frecuentes del inicio: período de garantía, propiedad del código y presupuesto por etapas.
 
 **Nombres de los sistemas**
 
@@ -91,18 +93,12 @@ Qué revisar:
 
 **Ñañemu POS** (`nanemu-pos.html`)
 
-- [ ] Requisitos: Windows 10 u 11, 4 GB de RAM y 500 MB libres.
-- [ ] Funciona sin internet.
-- [ ] Importación de productos desde Excel.
-- [ ] Migración a FenixERP con productos y clientes.
 
 **Karu Restaurante** (`karu-restaurante.html`)
 
 - [ ] Funciones (salen del sistema real): plano del salón en vivo, unir y separar mesas, comandas a la pantalla de cocina con cronómetro, platos agotados, dividir la cuenta, pre-cuenta en impresora de 80 mm, caja con vuelto, tarjeta y transferencia, factura electrónica, reservas, reportes con IVA y CSV, editor del plano, 4 temas y entrada por PIN. Ya no se prometen carta con QR, delivery ni insumos y recetas, porque el sistema no los tiene.
 - [ ] Capturas (`assets/img/karu-restaurante/`): se sacaron del sistema real con una base de demostración aparte. Las mesas, los pedidos, los mozos (Ana Rojas, Luis Gómez), la cajera (Rosa Vera), la administradora (Marta Sosa), los clientes, las reservas (sin teléfonos) y la semana de ventas de los reportes son ficticios. Para regenerarlas, sacalas en 1440 × 900 (el celular en 390 × 844 con el tema Paraguay) y convertílas a WebP de 1440 y 800 px de ancho.
 - [ ] Fotos de los platos (`assets/img/karu-restaurante/platos/` y las que aparecen en las capturas): son de Wikimedia Commons, con licencias libres (CC BY, CC BY-SA y CC0). Los créditos están en la página, debajo de “La carta, con fotos”. Las licencias CC BY-SA piden citar al autor y la licencia: si cambiás una foto, actualizá su crédito. Los precios son de ejemplo.
-- [ ] Demo gratis con la carta del cliente y capacitación en una tarde.
-- [ ] Preguntas frecuentes: “funciona igual en un café de cuatro mesas que en un restaurante con varias sucursales” y la factura con FenixERP. Confirmalo antes de prometerlo.
 - [ ] Animación “Miralo funcionando” (`demos/karu-restaurante.html`, incrustada en la sección `#demo`): muestra el flujo real del sistema con datos de ejemplo. Las mesas, los platos, los montos, los empleados (Ana, Luis, Rosa, Marta), el RUC 80000000-0, el timbrado 12345678 y el CDC de la factura son ficticios. Es un archivo independiente con los colores y tipografías de la app Karu (Outfit, Inter y JetBrains Mono), no los del sitio. Si el sistema cambia, actualizala.
 
 **Japuka Dental** (`japuka-dental.html`)
