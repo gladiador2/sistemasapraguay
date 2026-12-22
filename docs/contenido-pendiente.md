@@ -28,7 +28,7 @@ Esta lista dice qué es inventado y dónde está.
 
 | Qué | Dónde | Detalle |
 |---|---|---|
-| Instalador de Ñañemu POS | `nanemu-pos.html` | Todavía no está. El `instalador.exe` que se recibió el 22 de diciembre de 2026 es el de **FenixERP** 1.0.0, no el de Ñañemu POS. Mientras tanto, los botones piden el instalador por WhatsApp. GitHub no acepta archivos de más de 100 MB en el repositorio: el instalador va en **GitHub Releases**, y `.gitignore` excluye los `.exe`. |
+| Instalador de Ñañemu POS | `nanemu-pos.html` | Es el de FenixERP 1.0.0 (`instalador.exe`): Ñañemu POS es FenixERP sin la factura electrónica activada, confirmado el 22 de diciembre de 2026. Falta subirlo a **GitHub Releases**, porque pesa más de 100 MB, y cambiar los dos botones de WhatsApp por la descarga. |
 | Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar. |
 | Política de privacidad | `privacidad.html` | Es un texto modelo. Pedí que la revise un profesional. |
 
