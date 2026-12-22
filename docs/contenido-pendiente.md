@@ -19,6 +19,7 @@ Esta lista dice qué es inventado y dónde está.
 - Servicios: apps móviles, páginas web, ecommerce y SaaS.
 - **FenixERP (Fénix):** el sistema de ventas con facturación electrónica. En el sitio anterior se llamaba Fénix, y en este se llamó Factura Pya'e hasta diciembre de 2026. Las seis funciones del sitio anterior son reales: comunicación con SIFEN, envío y recepción de documentos, panel en tiempo real, respaldos automáticos, multiempresa y sucursales, y soporte 24/7. Las funciones de `fenix.html` salen de su explicativo, del guion del demo y de las capturas.
 - **Punto de venta, hoy Ñañemu POS:** gratis, con punto de venta, inventario, compras, ventas, reportes, clientes y la posibilidad de pasar a facturación electrónica. En el sitio anterior se llamaba Tu Primer Sistema.
+- **Instalador de Ñañemu POS:** es el de FenixERP 1.0.0, sin la factura electrónica activada. Está en GitHub Releases (`v1.0.0`). Para actualizarlo, publicá una versión nueva con el mismo nombre de archivo, `instalador.exe`: el enlace del sitio siempre apunta a la última.
 - Números: +500 clientes activos, 98 % de satisfacción, +5 años de experiencia y soporte 24/7. Conviene confirmarlos igual.
 - Horario de lunes a viernes, de 8:00 a 18:00.
 
@@ -28,7 +29,6 @@ Esta lista dice qué es inventado y dónde está.
 
 | Qué | Dónde | Detalle |
 |---|---|---|
-| Instalador de Ñañemu POS | `nanemu-pos.html` | Es el de FenixERP 1.0.0 (`instalador.exe`): Ñañemu POS es FenixERP sin la factura electrónica activada, confirmado el 22 de diciembre de 2026. Falta subirlo a **GitHub Releases**, porque pesa más de 100 MB, y cambiar los dos botones de WhatsApp por la descarga. |
 | Karu Restaurante | `karu-restaurante.html` | Las capturas y las funciones salen del sistema real, con datos ficticios. Siguen siendo de ejemplo los pasos para empezar. |
 | Política de privacidad | `privacidad.html` | Es un texto modelo. Pedí que la revise un profesional. |
 
